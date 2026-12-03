@@ -1,3 +1,26 @@
+# Python virtual environments
+apollo_env/
 venv/
+
+# Python cache
 __pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Existing repository exclusions
 reports/
+
+# Large raster and downloaded data
+*.tif
+*.tiff
+*.zip
+
+# FABDEM download cache
+data/cache/fabdem/dl_cache/
