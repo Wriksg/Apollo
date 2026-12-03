@@ -1,17 +1,20 @@
 from fastapi import FastAPI
 
 from app.config import settings
-from app.routers import analytics, layers, priority, verification
+from app.routers import analytics, layers, priority, recalibration, verification
 from app.services.db import init_db
+from app.services.recalibration import init_recal_table
 
 app = FastAPI(title="Apollo")
 
 init_db()
+init_recal_table()
 
 app.include_router(priority.router)
 app.include_router(layers.router)
 app.include_router(analytics.router)
 app.include_router(verification.router)
+app.include_router(recalibration.router)
 
 
 @app.get("/")
