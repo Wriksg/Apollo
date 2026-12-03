@@ -1,0 +1,202 @@
+[
+  {
+    "segment_id": "SEG-001",
+    "river": "Gandak",
+    "time_to_breach_hours": 20,
+    "exposed_households": 101,
+    "critical_facilities": 5,
+    "confidence": 0.66,
+    "lat": 24.9464,
+    "lon": 87.5776
+  },
+  {
+    "segment_id": "SEG-002",
+    "river": "Gandak",
+    "time_to_breach_hours": 100,
+    "exposed_households": 1877,
+    "critical_facilities": 4,
+    "confidence": 0.58,
+    "lat": 25.3438,
+    "lon": 85.1043
+  },
+  {
+    "segment_id": "SEG-003",
+    "river": "Ganga",
+    "time_to_breach_hours": 35,
+    "exposed_households": 1084,
+    "critical_facilities": 4,
+    "confidence": 0.56,
+    "lat": 24.8977,
+    "lon": 87.2746
+  },
+  {
+    "segment_id": "SEG-004",
+    "river": "Gandak",
+    "time_to_breach_hours": 59,
+    "exposed_households": 501,
+    "critical_facilities": 3,
+    "confidence": 0.79,
+    "lat": 26.1189,
+    "lon": 85.0227
+  },
+  {
+    "segment_id": "SEG-005",
+    "river": "Ganga",
+    "time_to_breach_hours": 95,
+    "exposed_households": 915,
+    "critical_facilities": 2,
+    "confidence": 0.66,
+    "lat": 24.9306,
+    "lon": 87.6722
+  },
+  {
+    "segment_id": "SEG-006",
+    "river": "Ganga",
+    "time_to_breach_hours": 17,
+    "exposed_households": 828,
+    "critical_facilities": 0,
+    "confidence": 0.69,
+    "lat": 25.1879,
+    "lon": 85.9258
+  },
+  {
+    "segment_id": "SEG-007",
+    "river": "Ganga",
+    "time_to_breach_hours": 99,
+    "exposed_households": 990,
+    "critical_facilities": 4,
+    "confidence": 0.6,
+    "lat": 26.3446,
+    "lon": 85.2758
+  },
+  {
+    "segment_id": "SEG-008",
+    "river": "Kosi",
+    "time_to_breach_hours": 112,
+    "exposed_households": 1337,
+    "critical_facilities": 4,
+    "confidence": 0.9,
+    "lat": 25.2233,
+    "lon": 85.673
+  },
+  {
+    "segment_id": "SEG-009",
+    "river": "Ganga",
+    "time_to_breach_hours": 11,
+    "exposed_households": 1404,
+    "critical_facilities": 1,
+    "confidence": 0.86,
+    "lat": 26.4704,
+    "lon": 87.9936
+  },
+  {
+    "segment_id": "SEG-010",
+    "river": "Ganga",
+    "time_to_breach_hours": 54,
+    "exposed_households": 619,
+    "critical_facilities": 3,
+    "confidence": 0.8,
+    "lat": 25.2297,
+    "lon": 86.2956
+  },
+  {
+    "segment_id": "SEG-011",
+    "river": "Ganga",
+    "time_to_breach_hours": 91,
+    "exposed_households": 596,
+    "critical_facilities": 5,
+    "confidence": 0.92,
+    "lat": 25.7961,
+    "lon": 87.132
+  },
+  {
+    "segment_id": "SEG-012",
+    "river": "Ganga",
+    "time_to_breach_hours": 74,
+    "exposed_households": 1543,
+    "critical_facilities": 1,
+    "confidence": 0.62,
+    "lat": 25.2589,
+    "lon": 88.4633
+  },
+  {
+    "segment_id": "SEG-013",
+    "river": "Gandak",
+    "time_to_breach_hours": 94,
+    "exposed_households": 1190,
+    "critical_facilities": 1,
+    "confidence": 0.82,
+    "lat": 26.1857,
+    "lon": 87.716
+  },
+  {
+    "segment_id": "SEG-014",
+    "river": "Ganga",
+    "time_to_breach_hours": 111,
+    "exposed_households": 115,
+    "critical_facilities": 6,
+    "confidence": 0.68,
+    "lat": 25.0355,
+    "lon": 85.7384
+  },
+  {
+    "segment_id": "SEG-015",
+    "river": "Gandak",
+    "time_to_breach_hours": 118,
+    "exposed_households": 1520,
+    "critical_facilities": 2,
+    "confidence": 0.64,
+    "lat": 25.4985,
+    "lon": 88.0964
+  },
+  {
+    "segment_id": "SEG-016",
+    "river": "Gandak",
+    "time_to_breach_hours": 64,
+    "exposed_households": 342,
+    "critical_facilities": 2,
+    "confidence": 0.61,
+    "lat": 25.99,
+    "lon": 86.8864
+  },
+  {
+    "segment_id": "SEG-017",
+    "river": "Gandak",
+    "time_to_breach_hours": 80,
+    "exposed_households": 927,
+    "critical_facilities": 4,
+    "confidence": 0.71,
+    "lat": 24.9386,
+    "lon": 88.4914
+  },
+  {
+    "segment_id": "SEG-018",
+    "river": "Gandak",
+    "time_to_breach_hours": 69,
+    "exposed_households": 236,
+    "critical_facilities": 6,
+    "confidence": 0.57,
+    "lat": 24.7193,
+    "lon": 87.1961
+  },
+  {
+    "segment_id": "SEG-019",
+    "river": "Gandak",
+    "time_to_breach_hours": 60,
+    "exposed_households": 1271,
+    "critical_facilities": 0,
+    "confidence": 0.7,
+    "lat": 25.6918,
+    "lon": 86.6382
+  },
+  {
+    "segment_id": "SEG-020",
+    "river": "Kosi",
+    "time_to_breach_hours": 76,
+    "exposed_households": 1812,
+    "critical_facilities": 0,
+    "confidence": 0.82,
+    "lat": 24.7291,
+    "lon": 88.0968
+  }
+]

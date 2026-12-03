@@ -1,7 +1,9 @@
 from fastapi import FastAPI
 from app.config import settings
+from app.routers import priority
 
 app = FastAPI(title="Apollo")
+app.include_router(priority.router)
 
 @app.get("/")
 def home():
