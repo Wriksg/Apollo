@@ -2,4 +2,4 @@ venv/
 __pycache__/
 .git/
 reports/
-data/verification.db
+data/db/

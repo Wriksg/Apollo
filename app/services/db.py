@@ -2,7 +2,8 @@ import sqlite3
 
 from app.config import BASE_DIR
 
-DB_PATH = BASE_DIR / "data" / "verification.db"
+DB_DIR = BASE_DIR / "data" / "db"
+DB_PATH = DB_DIR / "verification.db"
 
 
 def run(query, params=(), fetch=False):
@@ -18,6 +19,7 @@ def run(query, params=(), fetch=False):
 
 
 def init_db():
+    DB_DIR.mkdir(parents=True, exist_ok=True)
     run("""
         CREATE TABLE IF NOT EXISTS verifications (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
