@@ -10,3 +10,4 @@ languages:
 alert_thresholds:
   high_risk: 0.7
   medium_risk: 0.4
+model_path: models/apollo_risk.onnx

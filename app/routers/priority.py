@@ -2,6 +2,7 @@ from fastapi import APIRouter, HTTPException
 
 from app.config import settings
 from app.services.data_loader import SEGMENTS
+from app.services.model_service import SCORES
 
 router = APIRouter(prefix="/priority", tags=["priority"])
 
@@ -22,7 +23,11 @@ def rank(segments):
 @router.get("")
 def priority_queue():
     top = rank(SEGMENTS)[: settings["top_n"]]
-    return [{"rank": i + 1, **s} for i, s in enumerate(top)]
+    return [
+        {"rank": i + 1, **s, "risk_score": SCORES.get(s["segment_id"])}
+        for i, s in enumerate(top)
+    ]
+    
 
 
 @router.get("/{segment_id}")

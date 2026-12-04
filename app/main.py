@@ -1,7 +1,15 @@
 from fastapi import FastAPI
 
 from app.config import settings
-from app.routers import analytics, layers, priority, recalibration, verification
+from app.routers import (
+    analytics,
+    layers,
+    model,
+    priority,
+    recalibration,
+    reports,
+    verification,
+)
 from app.services.db import init_db
 from app.services.recalibration import init_recal_table
 
@@ -15,6 +23,8 @@ app.include_router(layers.router)
 app.include_router(analytics.router)
 app.include_router(verification.router)
 app.include_router(recalibration.router)
+app.include_router(reports.router)
+app.include_router(model.router)
 
 
 @app.get("/")
