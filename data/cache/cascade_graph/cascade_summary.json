@@ -1,0 +1,102 @@
+{
+  "total_nodes": 2141,
+  "total_edges": 6338,
+  "iterations": 3,
+  "alpha": 0.65,
+  "top_10_inland_cascade_nodes": [
+    {
+      "node_id": "asset::road_way_1133362706",
+      "node_type": "road_segment",
+      "label": NaN,
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 2.805667,
+      "cascade_gain": 2.805667
+    },
+    {
+      "node_id": "asset::road_way_1133354049",
+      "node_type": "road_segment",
+      "label": NaN,
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 2.660427,
+      "cascade_gain": 2.660427
+    },
+    {
+      "node_id": "asset::road_way_1133353640",
+      "node_type": "road_segment",
+      "label": NaN,
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 2.567442,
+      "cascade_gain": 2.567442
+    },
+    {
+      "node_id": "asset::road_way_1133119715",
+      "node_type": "road_segment",
+      "label": NaN,
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 2.56736,
+      "cascade_gain": 2.56736
+    },
+    {
+      "node_id": "asset::road_way_1132744045",
+      "node_type": "road_segment",
+      "label": NaN,
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 2.512254,
+      "cascade_gain": 2.512254
+    },
+    {
+      "node_id": "asset::road_way_1133355491",
+      "node_type": "road_segment",
+      "label": NaN,
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 2.471431,
+      "cascade_gain": 2.471431
+    },
+    {
+      "node_id": "asset::road_way_1133355489",
+      "node_type": "road_segment",
+      "label": NaN,
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 2.314169,
+      "cascade_gain": 2.314169
+    },
+    {
+      "node_id": "asset::road_way_1132744044",
+      "node_type": "road_segment",
+      "label": NaN,
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 2.193125,
+      "cascade_gain": 2.193125
+    },
+    {
+      "node_id": "asset::road_way_1133367947",
+      "node_type": "road_segment",
+      "label": NaN,
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 2.092348,
+      "cascade_gain": 2.092348
+    },
+    {
+      "node_id": "asset::road_way_1133363618",
+      "node_type": "road_segment",
+      "label": NaN,
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 2.063419,
+      "cascade_gain": 2.063419
+    }
+  ],
+  "outputs": {
+    "nodes_csv": "data\\cache\\cascade_graph\\cascade_node_scores.csv",
+    "edges_csv": "data\\cache\\cascade_graph\\cascade_edges.csv"
+  }
+}

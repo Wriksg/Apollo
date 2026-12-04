@@ -1,0 +1,46 @@
+{
+  "role": "Role 2 - Regional Risk, Hydrology & Validation",
+  "branch": "role2-hydrology",
+  "crs": "EPSG:32645",
+  "artifacts": {
+    "part4_flood_shadow": "data/cache/flood_shadow/flood_shadow_zones.geojson",
+    "part5_osm_assets": "data/cache/osm/rural_assets_2km.geojson",
+    "part5_osm_summary": "data/cache/osm/asset_density_summary.json",
+    "part6_segments_500m": "data/cache/segments_500m/segments_500m.geojson",
+    "part7_ttb_risk_geojson": "data/cache/risk_ttb/segment_ttb_risk.geojson",
+    "part7_ttb_risk_csv": "data/cache/risk_ttb/segment_ttb_risk.csv",
+    "part8_cascade_nodes": "data/cache/cascade_graph/cascade_node_scores.csv",
+    "part8_cascade_edges": "data/cache/cascade_graph/cascade_edges.csv",
+    "part9_backtest_report": "data/cache/backtest/backtest_validation_report.json",
+    "part9_backtest_csv": "data/cache/backtest/backtest_segment_metrics.csv"
+  },
+  "key_fields": {
+    "segment_ttb_risk": [
+      "unit_id",
+      "parent_segment_id",
+      "d_min_m",
+      "v_s_m_per_yr",
+      "mk_p_value",
+      "ttb_years",
+      "asset_density_local_km2",
+      "low_hand_area_km2",
+      "composite_risk_score",
+      "is_pre_monsoon_emergency",
+      "alert_level",
+      "priority_rank"
+    ],
+    "cascade_node_scores": [
+      "node_id",
+      "node_type",
+      "label",
+      "in_low_hand_basin",
+      "base_score",
+      "cascade_score",
+      "cascade_gain"
+    ]
+  },
+  "caveats": [
+    "Bankline segments currently originate from SYNTHETIC_TEST_FIXTURE until live Role 1 erosion outputs replace them.",
+    "Part 9 backtest uses deterministic variation around cached segment rates until multi-year STAC banklines (2019-2023 vs 2025-2026) are plugged in."
+  ]
+}
