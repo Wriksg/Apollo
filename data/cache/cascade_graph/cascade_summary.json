@@ -1,0 +1,102 @@
+{
+  "total_nodes": 2179,
+  "total_edges": 10302,
+  "iterations": 3,
+  "alpha": 0.65,
+  "top_10_inland_cascade_nodes": [
+    {
+      "node_id": "asset::road_way_1133362706",
+      "node_type": "road_segment",
+      "label": "road_1133362706",
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 5.07955,
+      "cascade_gain": 5.07955
+    },
+    {
+      "node_id": "asset::road_way_1133355487",
+      "node_type": "road_segment",
+      "label": "road_1133355487",
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 5.025917,
+      "cascade_gain": 5.025917
+    },
+    {
+      "node_id": "asset::road_way_1132742760",
+      "node_type": "road_segment",
+      "label": "road_1132742760",
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 4.812085,
+      "cascade_gain": 4.812085
+    },
+    {
+      "node_id": "asset::road_way_1133354049",
+      "node_type": "road_segment",
+      "label": "road_1133354049",
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 4.811117,
+      "cascade_gain": 4.811117
+    },
+    {
+      "node_id": "asset::road_way_1133119716",
+      "node_type": "road_segment",
+      "label": "road_1133119716",
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 4.735782,
+      "cascade_gain": 4.735782
+    },
+    {
+      "node_id": "asset::road_way_1133353640",
+      "node_type": "road_segment",
+      "label": "road_1133353640",
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 4.57001,
+      "cascade_gain": 4.57001
+    },
+    {
+      "node_id": "asset::road_way_1132744045",
+      "node_type": "road_segment",
+      "label": "road_1132744045",
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 4.493525,
+      "cascade_gain": 4.493525
+    },
+    {
+      "node_id": "asset::road_way_1133355491",
+      "node_type": "road_segment",
+      "label": "road_1133355491",
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 4.441344,
+      "cascade_gain": 4.441344
+    },
+    {
+      "node_id": "asset::road_way_1133354047",
+      "node_type": "road_segment",
+      "label": "road_1133354047",
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 4.364483,
+      "cascade_gain": 4.364483
+    },
+    {
+      "node_id": "asset::road_way_1133119715",
+      "node_type": "road_segment",
+      "label": "road_1133119715",
+      "in_low_hand_basin": true,
+      "base_score": 0.0,
+      "cascade_score": 4.344258,
+      "cascade_gain": 4.344258
+    }
+  ],
+  "outputs": {
+    "nodes_csv": "data\\cache\\cascade_graph\\cascade_node_scores.csv",
+    "edges_csv": "data\\cache\\cascade_graph\\cascade_edges.csv"
+  }
+}

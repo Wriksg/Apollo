@@ -1,0 +1,11 @@
+{
+  "total_500m_units": 371,
+  "d_min_m_min": 0.0,
+  "d_min_m_median": 76.04,
+  "d_min_m_max": 3212.53,
+  "v_s_m_per_yr_median": 11.75,
+  "outputs": {
+    "geojson": "data\\cache\\segments_500m\\segments_500m.geojson",
+    "csv": "data\\cache\\segments_500m\\segments_500m.csv"
+  }
+}
