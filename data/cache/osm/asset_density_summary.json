@@ -1,0 +1,17 @@
+{
+  "crs": "EPSG:32645",
+  "buffer_meters": 2000.0,
+  "buffer_area_km2": 290.9652,
+  "total_assets_within_2km": 1808,
+  "asset_density_per_km2": 6.2138,
+  "counts_by_category": {
+    "road": 1781,
+    "residential_building": 16,
+    "health_facility": 6,
+    "school": 5
+  },
+  "outputs": {
+    "raw_overpass_json": "data\\cache\\osm\\overpass_raw_2km.json",
+    "assets_geojson": "data\\cache\\osm\\rural_assets_2km.geojson"
+  }
+}
