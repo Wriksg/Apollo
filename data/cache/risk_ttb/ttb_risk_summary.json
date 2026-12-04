@@ -1,49 +1,49 @@
 {
   "total_units": 371,
-  "red_pre_monsoon_emergency_count": 38,
-  "ttb_years_min": 0.0108,
-  "ttb_years_median": 26.3502,
-  "composite_risk_score_max": 0.714,
-  "composite_risk_score_median": 0.126,
+  "red_pre_monsoon_emergency_count": 90,
+  "ttb_years_min": 0.0,
+  "ttb_years_median": 7.2076,
+  "composite_risk_score_max": 0.8647,
+  "composite_risk_score_median": 0.1693,
   "top_5_units": [
     {
       "priority_rank": 1,
-      "unit_id": "SYN_025_U004",
-      "ttb_years": 0.0108,
-      "mk_p_value": 0.0239,
-      "composite_risk_score": 0.714,
+      "unit_id": "SYN_024_U015",
+      "ttb_years": 0.0,
+      "mk_p_value": 0.0342,
+      "composite_risk_score": 0.8588,
       "alert_level": "RED_PRE_MONSOON_EMERGENCY"
     },
     {
       "priority_rank": 2,
-      "unit_id": "SYN_024_U015",
-      "ttb_years": 0.2702,
-      "mk_p_value": 0.0342,
-      "composite_risk_score": 0.5391,
+      "unit_id": "SYN_018_U010",
+      "ttb_years": 0.0,
+      "mk_p_value": 0.0124,
+      "composite_risk_score": 0.7882,
       "alert_level": "RED_PRE_MONSOON_EMERGENCY"
     },
     {
       "priority_rank": 3,
       "unit_id": "SYN_017_U013",
-      "ttb_years": 0.1022,
+      "ttb_years": 0.0,
       "mk_p_value": 0.0364,
-      "composite_risk_score": 0.5166,
+      "composite_risk_score": 0.7374,
       "alert_level": "RED_PRE_MONSOON_EMERGENCY"
     },
     {
       "priority_rank": 4,
-      "unit_id": "SYN_006_U001",
-      "ttb_years": 0.0784,
-      "mk_p_value": 0.0344,
-      "composite_risk_score": 0.5132,
+      "unit_id": "SYN_024_U014",
+      "ttb_years": 0.0,
+      "mk_p_value": 0.0342,
+      "composite_risk_score": 0.7315,
       "alert_level": "RED_PRE_MONSOON_EMERGENCY"
     },
     {
       "priority_rank": 5,
-      "unit_id": "SYN_004_U002",
-      "ttb_years": 0.0956,
-      "mk_p_value": 0.014,
-      "composite_risk_score": 0.4412,
+      "unit_id": "SYN_018_U009",
+      "ttb_years": 0.0,
+      "mk_p_value": 0.0124,
+      "composite_risk_score": 0.7256,
       "alert_level": "RED_PRE_MONSOON_EMERGENCY"
     }
   ],

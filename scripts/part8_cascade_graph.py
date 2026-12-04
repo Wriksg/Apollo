@@ -65,7 +65,7 @@ def main():
         node_meta.append({
             "node_id": nid,
             "node_type": ntype,
-            "label": row.get("name") or f"{cat}_{row.get('osm_id', idx)}",
+            "label": (str(row.get("name")).strip() if (row.get("name") is not None and str(row.get("name")).strip() and str(row.get("name")).strip().lower() != "nan") else f"{cat}_{row.get('osm_id', idx)}"),
             "in_low_hand_basin": in_low_hand,
             "base_score": 0.0,
         })
@@ -140,8 +140,8 @@ def main():
             "edges_csv": str(OUT_EDGES_CSV),
         },
     }
-    OUT_SUMMARY.write_text(json.dumps(summary, indent=2), encoding="utf-8")
-    print(json.dumps(summary, indent=2))
+    OUT_SUMMARY.write_text(json.dumps(summary, indent=2, allow_nan=False), encoding="utf-8")
+    print(json.dumps(summary, indent=2, allow_nan=False))
 
 
 if __name__ == "__main__":

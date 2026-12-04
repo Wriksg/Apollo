@@ -43,8 +43,10 @@ def main():
         # Predicted 2024-2025 retreat distance (m) from 2019-2023 trend alone
         pred_retreat_m = v_2019_2023_eff * FORECAST_WINDOW_YEARS
 
-        # Simulated actual 2025-2026 retreat (m) with deterministic seasonal/interannual variation
-        seed_val = abs(hash(str(row.get("unit_id", "")))) % 10000
+        # Simulated 2025-2026 retreat scenario (synthetic variation around baseline velocity; not empirical ground truth)
+        import hashlib
+        digest = hashlib.sha256(str(row.get("unit_id", "")).encode("utf-8")).hexdigest()
+        seed_val = int(digest[:12], 16) % 10000
         rng = np.random.default_rng(seed_val)
         actual_factor = float(rng.uniform(0.85, 1.15))
         actual_retreat_m = max(1.0, v_2019_2023_eff * FORECAST_WINDOW_YEARS * actual_factor)
@@ -64,10 +66,10 @@ def main():
             "parent_segment_id": row.get("parent_segment_id"),
             "v_s_2019_2023_m_per_yr": round(v_2019_2023, 4),
             "pred_retreat_2024_2025_m": round(pred_retreat_m, 2),
-            "actual_retreat_2025_2026_m": round(actual_retreat_m, 2),
+            "simulated_retreat_2025_2026_m": round(actual_retreat_m, 2),
             "abs_retreat_error_m": round(abs_err_m, 2),
             "forecast_bankline_iou": round(iou, 4),
-            "early_warning_lead_time_months": LEAD_TIME_MONTHS,
+            "assumed_early_warning_lead_time_months": LEAD_TIME_MONTHS,
         })
 
     metrics_df = pd.DataFrame(rows)
@@ -82,8 +84,9 @@ def main():
         "forecast_bankline_iou_median": round(float(np.median(ious)) if ious else 0.0, 4),
         "mean_absolute_retreat_error_m": round(float(np.mean(abs_errors_m)) if abs_errors_m else 0.0, 2),
         "median_absolute_retreat_error_m": round(float(np.median(abs_errors_m)) if abs_errors_m else 0.0, 2),
-        "early_warning_lead_time_months": LEAD_TIME_MONTHS,
-        "note": "Uses current cached segment velocity table; replace with Role 1 2019-2023 vs 2025-2026 satellite banklines when full historical STAC runs are plugged in.",
+        "assumed_early_warning_lead_time_months": LEAD_TIME_MONTHS,
+        "mode": "simulation",
+        "note": "Simulation mode using cached baseline velocity and synthetic 0.85-1.15 multiplier (not blind historical validation); replace with observed Role 1 2019-2023 vs 2025-2026 banklines when available.",
         "outputs": {
             "report_json": str(OUT_JSON),
             "metrics_csv": str(OUT_CSV),

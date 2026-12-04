@@ -43,7 +43,7 @@ def query_overpass(bbox_latlon):
   nwr["amenity"~"^(clinic|hospital)$"]({south},{west},{north},{east});
   way["highway"~"^(primary|secondary|tertiary|unclassified|residential|track)$"]({south},{west},{north},{east});
 );
-out center tags;
+out geom tags;
 """
     last_err = None
     import time
@@ -56,7 +56,10 @@ out center tags;
                     time.sleep(5 * (attempt + 1))
                     resp.raise_for_status()
                 resp.raise_for_status()
-                return resp.json()
+                payload = resp.json()
+                if isinstance(payload, dict) and payload.get("remark"):
+                    raise RuntimeError(f"Overpass error remark: {payload['remark']}")
+                return payload
             except Exception as exc:
                 last_err = exc
                 time.sleep(3)

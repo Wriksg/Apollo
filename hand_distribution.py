@@ -13,6 +13,9 @@ with rasterio.open("data/cache/hand/hand.tif") as src:
     print("Pixels > 100m HAND (likely unreachable/bad):", (clean > 100).sum())
     print("Pixels > 20m HAND:", (clean > 20).sum())
     print("Pixels <= 2.5m HAND (flood-shadow range):", (clean <= 2.5).sum())
+    if clean.size == 0:
+    print("Percentiles: clean array is empty; skipping percentile calculation.")
+else:
     print("Percentiles - 50th:", np.percentile(clean, 50))
     print("Percentiles - 95th:", np.percentile(clean, 95))
     print("Percentiles - 99th:", np.percentile(clean, 99))

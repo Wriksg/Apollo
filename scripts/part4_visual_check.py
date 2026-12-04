@@ -27,7 +27,7 @@ FLOW_ACC_PATH = "data/cache/hand/flow_accumulation.tif"
 FLOOD_SHADOW_PATH = "data/cache/flood_shadow/flood_shadow_zones.geojson"
 OUTPUT_PNG = "data/cache/flood_shadow/visual_check.png"
 
-DRAINAGE_THRESHOLD = 100  # the value currently in use, flagged as unverified
+DRAINAGE_THRESHOLD = 2500  # strict > threshold matching compute_hand.py
 
 
 def hillshade(elevation, azimuth=315, angle_altitude=45):
@@ -89,12 +89,12 @@ im = axes[1].imshow(
     norm=LogNorm(vmin=1, vmax=np.nanmax(flow_acc_plot)),
     alpha=0.8,
 )
-axes[1].set_title(f"Flow accumulation (log scale)\nCurrent threshold = {DRAINAGE_THRESHOLD} cells (highlighted below)")
+axes[1].set_title(f"Flow accumulation (log scale)\nThreshold > {DRAINAGE_THRESHOLD} cells (strictly greater than {DRAINAGE_THRESHOLD})")
 axes[1].set_xlabel("Easting (m)")
 plt.colorbar(im, ax=axes[1], fraction=0.046, pad=0.04, label="Upstream cells")
 
 # Overlay just the thresholded drainage network in red for direct comparison
-drainage_network = np.where(flow_acc >= DRAINAGE_THRESHOLD, 1, np.nan)
+drainage_network = np.where(flow_acc > DRAINAGE_THRESHOLD, 1, np.nan)
 axes[1].imshow(drainage_network, cmap="autumn", extent=plot_extent, alpha=0.6)
 
 # Panel 3: Hillshade + flood-shadow zones

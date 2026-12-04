@@ -1,6 +1,7 @@
 import rasterio
 from rasterio.warp import calculate_default_transform, reproject, Resampling
 
+# Expected input produced by fix_nodata.py (from raw/fabdem_aoi.tif, EPSG:4326 clipped AOI)
 SRC_PATH = "data/cache/fabdem/raw/fabdem_aoi_nodata_fixed.tif"
 DST_PATH = "data/cache/fabdem/fabdem_aoi_final.tif"
 TARGET_CRS = "EPSG:32645"

@@ -80,8 +80,10 @@ def main():
 
     records = []
     for i, idx in enumerate(idxs):
-        p1 = (xs[idx], ys[idx])
-        p2 = (xs[idx + 1], ys[idx + 1])
+        import math
+        angle = float(rng.uniform(0, 2 * math.pi))
+        p1 = (float(xs[idx]), float(ys[idx]))
+        p2 = (p1[0] + SEGMENT_LENGTH_M * math.cos(angle), p1[1] + SEGMENT_LENGTH_M * math.sin(angle))
         line = LineString([p1, p2])
 
         # Fabricate plausible retreat velocity (m/yr) and Mann-Kendall p-value.

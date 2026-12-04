@@ -22,7 +22,7 @@ if not hasattr(np, "in1d"):
     np.in1d = np.isin
 
 HAND_RASTER_PATH = "data/cache/hand/hand_cleaned.tif"
-OUTPUT_GEOJSON = "data/cache/flood_shadow/flood_shadow_zones.geojson"
+OUTPUT_GEOJSON = "data/cache/flood_shadow/flood_shadow_zones_stage_a.geojson"
 
 HAND_THRESHOLD_M = 2.5
 MIN_AREA_M2 = 900  # drop slivers below this

@@ -74,7 +74,8 @@ def main():
             for sub_seg in split_linestring_by_length(ln, SEG_LENGTH_M):
                 d_min = float(sub_seg.distance(all_assets_union))
                 v_s = float(row.get("v_s_m_per_yr", 0.0) or 0.0)
-                mk_p = float(row.get("mk_p_value", 1.0) or 1.0)
+                raw_mk_p = row.get("mk_p_value")
+                mk_p = 1.0 if (raw_mk_p is None or (isinstance(raw_mk_p, float) and raw_mk_p != raw_mk_p)) else float(raw_mk_p)
                 rows.append({
                     "unit_id": f"{row['segment_id']}_U{sub_idx:03d}",
                     "parent_segment_id": row["segment_id"],

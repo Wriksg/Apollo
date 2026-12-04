@@ -34,8 +34,9 @@ adjacency_mask = geometry_mask(
     invert=True
 )
 
-flood_shadow_mask = low_hand_mask & adjacency_mask
-flood_shadow_mask = binary_dilation(flood_shadow_mask, iterations=1)
+eligible_mask = low_hand_mask & adjacency_mask
+dilated = binary_dilation(eligible_mask, iterations=1)
+flood_shadow_mask = dilated & eligible_mask
 
 mask_uint8 = flood_shadow_mask.astype(np.uint8)
 polygons = []

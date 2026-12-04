@@ -5,7 +5,9 @@ if not hasattr(np, "in1d"):
 from pysheds.grid import Grid
 
 CONDITIONED_PATH = "data/cache/fabdem/fabdem_conditioned.tif"
+import os
 OUT_DIR = "data/cache/hand"
+os.makedirs(OUT_DIR, exist_ok=True)
 
 grid = Grid.from_raster(CONDITIONED_PATH)
 dem = grid.read_raster(CONDITIONED_PATH)
@@ -36,6 +38,12 @@ print("HAND raster saved.")
 
 # Quick stats
 hand_data = np.array(hand)
-valid = hand_data[hand_data != grid.nodata]
-print(f"HAND min: {valid.min():.2f}, max: {valid.max():.2f}, mean: {valid.mean():.2f}")
-print(f"Pixels with HAND <= 2.5m (flood-shadow candidates): {(valid <= 2.5).sum()} out of {valid.size}")
+finite_mask = np.isfinite(hand_data)
+if grid.nodata is not None and np.isfinite(grid.nodata):
+    finite_mask = finite_mask & (hand_data != grid.nodata)
+valid = hand_data[finite_mask]
+if valid.size == 0:
+    print("HAND stats: no finite valid cells found.")
+else:
+    print(f"HAND min: {valid.min():.2f}, max: {valid.max():.2f}, mean: {valid.mean():.2f}")
+    print(f"Pixels with HAND <= 2.5m (flood-shadow candidates): {(valid <= 2.5).sum()} out of {valid.size}")
