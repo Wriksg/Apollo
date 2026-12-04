@@ -1,0 +1,11 @@
+services:
+  apollo:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - apollo_db:/apollo/data/db
+    restart: unless-stopped
+
+volumes:
+  apollo_db:
