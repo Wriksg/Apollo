@@ -1,0 +1,1770 @@
+{
+  "project": "Apollo 1 - Multi-Sensor Riverbank Erosion & ML Change Detection",
+  "generated_for": [
+    "Role 2 (Hydrology, Risk & Cascade Modeling)",
+    "Role 3 (Explainability API & Frontend)"
+  ],
+  "summary": {
+    "total_artifacts": 246,
+    "total_bytes": 1879125142,
+    "total_mb": 1879.13,
+    "git_tracked_artifacts": 45,
+    "gitignored_external_artifacts": 201,
+    "gitignored_external_bytes": 1848894272,
+    "gitignored_external_mb": 1848.89
+  },
+  "groups": {
+    "role2_cached_rasters_tif": {
+      "count": 160,
+      "bytes": 1452553920
+    },
+    "role2_banklines_geojson": {
+      "count": 16,
+      "bytes": 6743513
+    },
+    "role2_transect_vectors_and_csvs": {
+      "count": 6,
+      "bytes": 1327227
+    },
+    "role2_onnx_mc_rasters_tif": {
+      "count": 42,
+      "bytes": 294746669
+    },
+    "role2_onnx_mc_reports_json": {
+      "count": 14,
+      "bytes": 11197
+    },
+    "role2_models_and_inference_code": {
+      "count": 5,
+      "bytes": 123529980
+    },
+    "role3_sensor_attribution_csvs": {
+      "count": 3,
+      "bytes": 212636
+    }
+  },
+  "artifacts": [
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2019/fused_water_confidence.tif",
+      "size_bytes": 9087510,
+      "sha256": "16b51ef628afb7b6c654dbe3849fe94f51a7331c7252e923d4ff7009890a34f5",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2019/mndwi.tif",
+      "size_bytes": 9087510,
+      "sha256": "7cf3bf3abd6a4e18485a90c7c860118d9abb5a3e09895f9d58de7b7645900692",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2019/ndvi.tif",
+      "size_bytes": 9087510,
+      "sha256": "9aa207522781e72c31a7d8a6d8d1d35830f333a2284610d94522b3f091175339",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2019/s1_vh_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "bcf31db2eef40927f6e17089cf52ea1cf0cf08e89bc2ae23113c01eb2d789582",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2019/s1_vv_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "9fd00c3cb5341cef4508a6d89d238eebb2c5dacbee25076703b92844003617a2",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2019/s2_B03_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "c1321096f7f9202879ab52536a51cdc7f3408b0143903d9d150ee4295e48e0af",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2019/s2_B04_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "53d6c7b736907d17a89744613021153dcc53261513d4a8353c0e3b5042806b92",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2019/s2_B08_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "13d2861adfd093b9a8b13cf310d8b7fa67e584084926e4f4de1c5732a9ad523b",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2019/s2_B11_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "ea443f2a680e57781274b5c2d5df0eaf6206635daf99157fed5ba3dd7ccfacc2",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2019/sar_water_prob.tif",
+      "size_bytes": 9087510,
+      "sha256": "8b66382e3905656987f6648ca30b7958b7e577bfe5361f26af35fdd88b1d5bfb",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2020/fused_water_confidence.tif",
+      "size_bytes": 9087510,
+      "sha256": "9f94c49680dccdaf03217e88660bb2d2a73e7b17a407a6e07ddda85dba85b03a",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2020/mndwi.tif",
+      "size_bytes": 9087510,
+      "sha256": "b6f25268529bd539797288e0f67a5047fc7e5415eed3370bd3c1ef63a26eaf6c",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2020/ndvi.tif",
+      "size_bytes": 9087510,
+      "sha256": "38c2da84c05af2d4f8d8d19b47fd865866646f6c73bbd28164fd60c212f087f7",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2020/s1_vh_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "f8b6dcec950612f40ae84b4e90cd1820c199e5883ab48eb620150f6c9d3cc009",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2020/s1_vv_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "3e3458d98d3f51245d5ef267593ac0a372d2a97bb416eb02914cb154d7242377",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2020/s2_B03_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "68322f650afc6c602d9cf04e94293ee8d784a93ce06e1f9c8492728e2882cf8c",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2020/s2_B04_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "43fe17fa759074aee9a83ac654e26ff14d15e90bb8fb074250406ce914ab356d",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2020/s2_B08_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "e135526a5368827c79e3f95c8aa24cecd4ab42bb2e600abb2036347be147c611",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2020/s2_B11_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "2e2adc3536a92b1e85bcdbbc4698d6402a1e8879e330f9a00aa5a4cb53faeeca",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2020/sar_water_prob.tif",
+      "size_bytes": 9087510,
+      "sha256": "399489e2c7507cf88cc0f8538af17e2e0659910033a6834de08335b715794300",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2021/fused_water_confidence.tif",
+      "size_bytes": 9087510,
+      "sha256": "5a704aa154b9b6ec9af0354f2105b020a14f63a244611ec6b69e7a1744ac08cc",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2021/mndwi.tif",
+      "size_bytes": 9087510,
+      "sha256": "ccef01f802c6ad15d7d289c46ea0a720f96ab06ace516212e4d08d8923c944fa",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2021/ndvi.tif",
+      "size_bytes": 9087510,
+      "sha256": "42379252b1a272a2d95e0d7dac15ee96383416b0ecb5d14fb9579895a65d5fe5",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2021/s1_vh_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "5a1aea642534a440dda815ab909a2bbfc7273bfdfd0ce5b5e43b3f5949b64950",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2021/s1_vv_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "3855a520ac4f4eb50e942d7cc923462b42ac669fb18f0a1b7af3fba33e348b90",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2021/s2_B03_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "268bfa8a8ec4ebe5a14cf6a5cd84e0e2f86c08fa9c513048be1cb0d3e9db2da3",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2021/s2_B04_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "77b50f2d0cb2c5670480a06293f73f42d9c0391c0159a34d41d908350f30b190",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2021/s2_B08_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "7cbc3b511c60a1b74c02d85b34e7fe1d7cfc031b921961a708ad51bac8755c7f",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2021/s2_B11_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "893cdd097d0efcc91c8e32e2df06154a0995ea2e1e98409d6221b43fcaea1ed5",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2021/sar_water_prob.tif",
+      "size_bytes": 9087510,
+      "sha256": "6cb67c440410bd9e8e5b9cad8da9bb894368151fe79cb8c55eea273820fdb33b",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2022/fused_water_confidence.tif",
+      "size_bytes": 9087510,
+      "sha256": "005f9d63b485fcc8561bf4676e2694c2a35497b5e60cf253cb5cd6910b79b2b4",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2022/mndwi.tif",
+      "size_bytes": 9087510,
+      "sha256": "efd007ee8e25bc76a170f1e63402becd7dfd84da117cbc65859c55f28c7f3f3e",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2022/ndvi.tif",
+      "size_bytes": 9087510,
+      "sha256": "25f5f14554fd1ee4b75fbfe7df3cfd1fce7349fb805f069005be52203da67dbf",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2022/s1_vh_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "4c951ee3838091d6c47c6a6d32b6453b6fa1fb1b204222c24e40d6d8f7bfb367",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2022/s1_vv_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "b601c1b994cefe32af2e2780934a25fbbdcd6d5c831536fb7bd48efe1fb63900",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2022/s2_B03_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "58f7f025e4ba440c42d6bbb15d8c60b804e97df23740e724e66e48056990c54a",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2022/s2_B04_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "11479059856a6f9c9b1ea57bbb560c661238b9d91d618fc56077f90a5b27a31a",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2022/s2_B08_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "99e696d37087cd5c02dcf14feaec87767131679b4c22c02e5f960355e4d7e84d",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2022/s2_B11_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "01f59a5378a5c31cfa2db7fc4fbcf68f98d876d736370ff77741cf12cf6d2874",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2022/sar_water_prob.tif",
+      "size_bytes": 9087510,
+      "sha256": "2593e942308dd0fd3e92dd60df7f6c46962f4439546c84364c9233e846492ca4",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2023/fused_water_confidence.tif",
+      "size_bytes": 9087510,
+      "sha256": "c1117478916a5274202b29301c9a2ec21fc46de60a9cb1cbc57c44080dab450a",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2023/mndwi.tif",
+      "size_bytes": 9087510,
+      "sha256": "9dffa3f3c296f40a5f7ace831c508db1e1f79c68d148f27425f34a8215a9e5b4",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2023/ndvi.tif",
+      "size_bytes": 9087510,
+      "sha256": "8936102bc13fef2064925a9ac06699c4fb7b02ea06bf1cc48a9f5ffb24b0c3be",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2023/s1_vh_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "653f339a4bb9b0fffb14ee32583ac47cb93240beb74331f8b7c6eeecc2953488",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2023/s1_vv_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "63bf03669f2281ef5079daaffebd97d5461bb8f986931436d47ce6b909ba28a9",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2023/s2_B03_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "a0e9e21e99fbbde0abcf0719a67c9a3fce327a0eb4af942acef79f1e0dfe9ab4",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2023/s2_B04_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "fc834081e7dddb9f7905ed53d15f3fe9e5e13c6550fa8a193cf718be2c4e9cb5",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2023/s2_B08_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "0f0dea739966cb138721017f91eb7578f84bd86c94699a469e3eda527fa5163f",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2023/s2_B11_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "643d35e9ecbe19601ec1be61de06b892caf70c2144b2f3e2b2c9e0ccd8f92d62",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2023/sar_water_prob.tif",
+      "size_bytes": 9087510,
+      "sha256": "e3592162591db1894dc90829a3c4a4b6319300f11272996875fa1760ae0b2e61",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2024/fused_water_confidence.tif",
+      "size_bytes": 9087510,
+      "sha256": "15bf52a30ceabd07ed5273f6cbf9ef975deb3c09ace5d9cc4279d1ff7272ecb0",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2024/mndwi.tif",
+      "size_bytes": 9087510,
+      "sha256": "00b3bc4e2543d81bcfa34d91fb451e9409c8d7a638d8640c7f606738fe2ba141",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2024/ndvi.tif",
+      "size_bytes": 9087510,
+      "sha256": "fdbc576fd4a11ba54bc9fdf17d31b16078f8b3174c9e95e7d19ab09536f74e4b",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2024/s1_vh_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "7a8b8388100daed7534806eedf5acb5348605a75ead11c9fb77a03ec7b7cb708",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2024/s1_vv_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "adfaa1e4b0e57c2a7e9412ba5e2ba257768dc1969a293eaf70aee14bcc55f586",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2024/s2_B03_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "4bad6f56023e21dd288f4ec8093e8bdfbad66f6ff1db5ac1f4cf644c0f95ed83",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2024/s2_B04_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "d63fdf2623fc61497c5b54b4861ce0f5140920111a177370314193dfba147be9",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2024/s2_B08_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "58f158e4540184924c66922496923f5fa5ebed5e83611c3087c360997ebeb01c",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2024/s2_B11_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "0103a7bc0775ba0c3873dd7133ae04903f0076491227f9375731f9e58d5502c8",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2024/sar_water_prob.tif",
+      "size_bytes": 9087510,
+      "sha256": "5ae49e93c18497671ab9a3984ae6492a0b63dd7964106db02f42b070cd31242f",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2025/fused_water_confidence.tif",
+      "size_bytes": 9087510,
+      "sha256": "e60b7c9db32cf4dc910e781519be4f62dd5923d4ae6b8d1767e1432dbea5545e",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2025/mndwi.tif",
+      "size_bytes": 9087510,
+      "sha256": "77bb50cfcaf31b0eda787ecec28db26247e57b07eabb9e2a78014c3ef5e0e227",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2025/ndvi.tif",
+      "size_bytes": 9087510,
+      "sha256": "fd55b6248db4cdadbdd9533bdf84a22f7a8fccb1dc87d4d9a999f47c5dd124e8",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2025/s1_vh_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "87305ee057fb3c9170f800f09efe991b073bde3d106af0e7ce93f2924497c4fd",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2025/s1_vv_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "078f541b2999bf58b8c094f76d232ddcd83ccc22b3119d02dcbad9f3126cd138",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2025/s2_B03_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "b943849df65097caad97cc06176ee53bec1dbb3523ade8ec3a67fd7a008c549f",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2025/s2_B04_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "79b5a7a8016cae4f471f8cecbd6a241edf22c545a35107d7ca4895e874f462a1",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2025/s2_B08_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "d9f24ecc8cbeb1c6eaea1d90300674951b44d3dece8e9171fc95add2944e12ce",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2025/s2_B11_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "d3cb0a94a901bb35e09e0025dd39fd55b27f3c3248293df5dbb6551953b8b2be",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2025/sar_water_prob.tif",
+      "size_bytes": 9087510,
+      "sha256": "e1b137fd5781383b5484044aa8bde86b1846bba7cef5ac80e4ac37570084d0e6",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2026/fused_water_confidence.tif",
+      "size_bytes": 9087510,
+      "sha256": "cb3920a31777cda23b7c1669cd1a1ba3150b116dfe442da71fa12e494bd11583",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2026/mndwi.tif",
+      "size_bytes": 9087510,
+      "sha256": "32a3e574740b700722a924c40aeba12c5bc881446c7b82c1b2857b6917119215",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2026/ndvi.tif",
+      "size_bytes": 9087510,
+      "sha256": "ae4bae1ed35fca48926a79954ffd3aa7a9750b5b0b7121ec9a5fd4c1eb04ccca",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2026/s1_vh_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "5af23cb9ff149dcb1c25136c651d05e6b89813a34b384f9639c0657cf44704e9",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2026/s1_vv_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "27046e6c64afc84fd72699f1030f9af32cb2779c83554936c570819cdcca0cdb",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2026/s2_B03_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "d2bf5aef02f81321b662e3e8bd2954b3ac5fa327c83a37985f783b823541d3d3",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2026/s2_B04_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "6186d393c0920462e61001ce44c35e7e806b9f378d9db829a5773ad9e2e046b7",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2026/s2_B08_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "574b23587bd9d39027d9c1975855860079c7bc075d05e5aff6df15ef3ddf1ce6",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2026/s2_B11_clean.tif",
+      "size_bytes": 9087510,
+      "sha256": "cdd230d71087e40f090660141c77a431aa28acefbdd529a6a51d7991a6e43049",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/primary_aoi/2026/sar_water_prob.tif",
+      "size_bytes": 9087510,
+      "sha256": "7e3a71326a33ba8069259edeec15185c49cd91118d8e0f67f4c5543f69dd559f",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2019/fused_water_confidence.tif",
+      "size_bytes": 9069414,
+      "sha256": "1f9ebfdb7a95042be0bb8f867d84732a29324c65bb8de7b3fe9158bb04a5360c",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2019/mndwi.tif",
+      "size_bytes": 9069414,
+      "sha256": "0cef39979d04a484ba069f27bc51d550fabdbae410f528a111162109320ed19e",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2019/ndvi.tif",
+      "size_bytes": 9069414,
+      "sha256": "56f3427076f144b79a360fc09dae6a0a051e016baf279277e96329baa102ce03",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2019/s1_vh_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "4689d283334de79363a9a66e644542cb280307648c1b81475b1e2b7b8df306c7",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2019/s1_vv_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "33dc1ca21ce780ac769681327fefa630fe2f8c81cbbd6db365d08903f77cdb96",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2019/s2_B03_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "18b1c03f8e1b6f3d9963de15065d704375cccb30483a1e6140549c2a308bba9e",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2019/s2_B04_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "4c77864efced8e09610042a34db8ea5a1d3c6589aec3ee7896e4dec2b9ede252",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2019/s2_B08_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "d065b787dab4b3949e6385debd0232e73016486182cf254c10d3c99d57bbf697",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2019/s2_B11_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "c362054a6b36814199cf98ee6d9612740eb4000fc41ffef8a07fa7b5a8596040",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2019/sar_water_prob.tif",
+      "size_bytes": 9069414,
+      "sha256": "a82bd97a8b4950e3298745432179e22c71984df19dcb9d01f818a662c739a137",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2020/fused_water_confidence.tif",
+      "size_bytes": 9069414,
+      "sha256": "06bfb548fbdabec68b914c8c979e5c89e0549dfdf2fd331592db02c332421221",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2020/mndwi.tif",
+      "size_bytes": 9069414,
+      "sha256": "7ac938bb98b3cb9922f0db7a8618ae2a8cb9d57d1ea984368d0188038e47ab2a",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2020/ndvi.tif",
+      "size_bytes": 9069414,
+      "sha256": "f2714a66afffcf773e6083bd3efe9a8c29292d07d7c9de37a3c3415767400577",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2020/s1_vh_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "626153edfbb6f2d0b655014e1f9adda0787ea68a466cd2c5eaac8075b8d0446f",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2020/s1_vv_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "25aaba7f0af5dfa6d5e61f40d51b0c86ffed0bca3adc6bed3d99ca9f4c9b6aa2",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2020/s2_B03_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "b00c14699384e98bc453831d8d61158211842c754b9eae5966d425a328856b09",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2020/s2_B04_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "dd8748e20b1bc2decf9f216e724473a95e5392cd3099573852918b402ef3a825",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2020/s2_B08_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "e7e98ef22ce0669035dd09ca487eb9b8bac04d6ceee8264cd3d9638d834334df",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2020/s2_B11_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "6c3223650381bb8c6942495b817039441ed93db273658a443b1209858d61c696",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2020/sar_water_prob.tif",
+      "size_bytes": 9069414,
+      "sha256": "cc085ee256cf429f72f9b06d97c7cab0cff635219f6354974ac881a1c5d672ec",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2021/fused_water_confidence.tif",
+      "size_bytes": 9069414,
+      "sha256": "34bab426421f5e00f10c9d80a3b82347d31b2c04c4b38f007d814ee629cf7d62",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2021/mndwi.tif",
+      "size_bytes": 9069414,
+      "sha256": "2b4e64ac31e3b89cfa14436263755757c336d975a64b856729094c0b20ea1387",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2021/ndvi.tif",
+      "size_bytes": 9069414,
+      "sha256": "cc7fc564593bfc908093439a6b66bf10b78dfae9c5c854e89d5c5faa2ce9b1ca",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2021/s1_vh_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "73440cbc529a82e48923b720fb39d77e0378b9dc8cbb2a55b30e9ef5531f9013",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2021/s1_vv_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "598c29d51ada25e7e4c9ba621b4f075ab50fbdfff91d91f80fd470e6f147f792",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2021/s2_B03_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "69fdbf6981cdb83698305f201bfc3037f4cd8b6c3ed13d70215cee75ba6242db",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2021/s2_B04_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "47ebc27445438b30ba3e4d909a3d3faebe566194d06d90ef75676c52be2f2776",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2021/s2_B08_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "053ce7f1388e8a3ed89f2d402b49de01c3336538fe925469301359f413ec0115",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2021/s2_B11_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "f200976b2246b303d47d4d9c0bc39864fd138a582f86c68ab4a63631d00b1359",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2021/sar_water_prob.tif",
+      "size_bytes": 9069414,
+      "sha256": "1652e905c56f2935ff917cf16f4ab4e775c7ff7ff0cd661dd3548259bce2206e",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2022/fused_water_confidence.tif",
+      "size_bytes": 9069414,
+      "sha256": "8c9b1a0d2b4c70c0045a1ec4c4f5b1e761b74c853d64b70d4064a612a1d39d9e",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2022/mndwi.tif",
+      "size_bytes": 9069414,
+      "sha256": "b42fd40596b378436fb6e01200b5084d7ad2402e51afa4107f3a862163ed2156",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2022/ndvi.tif",
+      "size_bytes": 9069414,
+      "sha256": "f6f3552dfda8533296db828b60e809bc5aa16e7f7017fd1c07c929befde88eed",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2022/s1_vh_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "d854a232136e2f3231712131b2f2fd2c8f22a443e05c04a7397ed79ecbed9659",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2022/s1_vv_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "378bea11acf5a3fd0b8bf67f24d0274106ffd5ca69596de3c8d463182dc16794",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2022/s2_B03_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "1bc5c8415b9779b37ea94a43e4de8b43641ef025878a4d85de83b82c1880c82a",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2022/s2_B04_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "22f5f235a0cf84c8c4f501df8225f4a000a6bed6fd5d34481e52d52f7fc8f475",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2022/s2_B08_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "e9ef33f37b2e7d2f9bac5a49b471067e627b2653e709695133cc29d8c6b6f7b8",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2022/s2_B11_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "b3ab905cea751305428ed36f8233fe17c177a76dde62e804868759d6be445d0e",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2022/sar_water_prob.tif",
+      "size_bytes": 9069414,
+      "sha256": "4427aa531fe380c82ad6deb4c2f1ace87bb53d7f958684983310a3612e4ad3e6",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2023/fused_water_confidence.tif",
+      "size_bytes": 9069414,
+      "sha256": "cdba1e0eab81332555956b22ff263a06aacaee7a88491939ac9a6be6fb330305",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2023/mndwi.tif",
+      "size_bytes": 9069414,
+      "sha256": "f7a60955f172a07837cb40c739bbe8eaec3dc24f3f42f4b14b615c8468365f36",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2023/ndvi.tif",
+      "size_bytes": 9069414,
+      "sha256": "a717721ed25d4a53a529ec9ea49a66beb141399b14366c1a10bdbb9912ac2311",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2023/s1_vh_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "fd8c5818b6b07d7072b7253d29493e2ab75361e399ff43e06da38aba4bad1f37",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2023/s1_vv_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "b5cdf87cff2689ca0c3d26e350f4645a2bd486223c9b9b321a6c0320c481265e",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2023/s2_B03_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "2f20673dee1de5a0143504ed4ae5856bfc9e19c50aa4ea6d0bfb4a1af349cad0",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2023/s2_B04_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "a0fb6eb2653bf3adbeadbffaedf27ffc3dcff7a04de361426948e09599cf2843",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2023/s2_B08_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "ac4121620e53b834a3cf6c908eaac4472a178b462b14ba6d1ab9280eac6aac64",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2023/s2_B11_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "ee411deabf547546089657de20759bd04e9742673e90640fd3b6337d190a53d8",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2023/sar_water_prob.tif",
+      "size_bytes": 9069414,
+      "sha256": "f5260aa5abe4d964d6a7daf8aeecfdd2630901eca4e9f173b16e450cfb918bad",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2024/fused_water_confidence.tif",
+      "size_bytes": 9069414,
+      "sha256": "aad3cbf1b0baf718a98a1e4e971abd465cb147dfa85d7413854eb6b8556e1839",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2024/mndwi.tif",
+      "size_bytes": 9069414,
+      "sha256": "0501aa709459339419f146a3367026543063b4dfd732121f74aa242a2d13ee66",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2024/ndvi.tif",
+      "size_bytes": 9069414,
+      "sha256": "ca0265f7c23d613424c5cda43efeb46f1ef3927cfa0d7735f68b6ddc079000f1",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2024/s1_vh_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "791b2d0b82453bf7eb83e01b20c57cf5b57fdab75f192f3f260d437c32106387",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2024/s1_vv_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "7a37fa6efc2cd0b0ca63bb90e2def9a702dcd424d5ad4ed81b86221d21f8d9f5",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2024/s2_B03_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "585545dd0c1d061d2c0d9c7ddbe7f1a820d4ecd6ac29b82874120d99d13ad244",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2024/s2_B04_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "b3423bce9af716de923de7829195fa0aa52f0aed1f233a6a33f13c7d29b9bc42",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2024/s2_B08_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "4f447dcb6c60f068616a3987c4a8de9cbc6dad0ce9b0dff9608dba64f3d3f108",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2024/s2_B11_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "18f60fe8494ee49d9962a61453161892b88eb43b888874b171d70172e9c88e23",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2024/sar_water_prob.tif",
+      "size_bytes": 9069414,
+      "sha256": "7186bd10b44c8369b85d71a847c684a4c5b15ffa85ff2f5d1cb998ad21050d48",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2025/fused_water_confidence.tif",
+      "size_bytes": 9069414,
+      "sha256": "b0a2939a8cc4af84c7085eb3f5a986db879b1f907f586948efbb7ff79db07150",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2025/mndwi.tif",
+      "size_bytes": 9069414,
+      "sha256": "5f834129e10f4def6e3374248ebb18a278306aabfb1ea45bf2ee5822f60082cc",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2025/ndvi.tif",
+      "size_bytes": 9069414,
+      "sha256": "db0c17ad6db45196e104aafd666565f2dc70c45ee6f4d5098809df5f54430939",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2025/s1_vh_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "e3d7229a3428f129c842da16fa1eabc1211e998f43a92528d5623365b6536465",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2025/s1_vv_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "e39089fedc719a619583aa97f7c2e539c6406486018c9ff46a4ad15b020051bd",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2025/s2_B03_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "c92f785b3300e95d4a8fba57777eaf3a35554733475f5267bedcd1400cbca572",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2025/s2_B04_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "2c8d9801a552a17342168b9138cb4f2c8de36a77299c9f8a18ef18cd80a5a8ed",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2025/s2_B08_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "4ade0d33c59d6997e333dd3be0fdb8c543b21352c067ff96da2c526e5c4abd4d",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2025/s2_B11_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "b55b25bd7d2ea86d1b806e2ca669a551ae3fe32cda0b269a1800c84d386ffc7d",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2025/sar_water_prob.tif",
+      "size_bytes": 9069414,
+      "sha256": "4f6dcb74062012a7032c8a0fed0437cfdbfd5c46eeca41e39b36b7ae15613bfa",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2026/fused_water_confidence.tif",
+      "size_bytes": 9069414,
+      "sha256": "53c16da37fe49c48ccbe4310324a0bbeb8730dc53eeebdfeef71ae7c3c34972b",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2026/mndwi.tif",
+      "size_bytes": 9069414,
+      "sha256": "a370904db15e8edf1060bf33d77f42a1eb66191101d7b255e48655d8ab7bd467",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2026/ndvi.tif",
+      "size_bytes": 9069414,
+      "sha256": "6b49b8d1cd6f5375c2f859e8a2c45788d793710b2afe59f394e02e9cdf8537a6",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2026/s1_vh_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "c4c232defbdefdcca5b5bc09a696a30598ac2fe0cdc2685a917c5d19b5508b30",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2026/s1_vv_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "c1a998fe7fad3edfdadf8ce4fd79317776e73e7d2e01051f11833423620f2ef9",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2026/s2_B03_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "9cfc7d57d36fff60e28e6c9ad5ad22fe8c53df492385e8f40115ab18a3eae435",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2026/s2_B04_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "a3d4ef91569e643b0c3ce4781e18ba5f1be537a08c4b20417befaa45212d9366",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2026/s2_B08_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "91996c1d78ea31bd373b4ae60a1ce6189237965d6281c22204693ff20c5ddf2c",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2026/s2_B11_clean.tif",
+      "size_bytes": 9069414,
+      "sha256": "595824032f84119760392f29433480f6904fa33922fcd66ceb8cb83356e02f2e",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_cached_rasters_tif",
+      "path": "data/processed/secondary_aoi/2026/sar_water_prob.tif",
+      "size_bytes": 9069414,
+      "sha256": "525ec3954059d78d59de7184ef1b87517e0a57208318c869a1f95562a74be627",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/primary_aoi/2019/bankline.geojson",
+      "size_bytes": 512273,
+      "sha256": "58be35a62d502de9fb5afcbea1b89c52cea907a989d70a8cd2287f2b3f3addb3",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/primary_aoi/2020/bankline.geojson",
+      "size_bytes": 543405,
+      "sha256": "c081209ac56cabee661049cee6c7dadcf805ad6feee3f672874b2b36137b0f13",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/primary_aoi/2021/bankline.geojson",
+      "size_bytes": 292830,
+      "sha256": "d3c6069d65b420de5fcdf231c6319228c9f8217164eaef6105cd63ab1bf7e1a6",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/primary_aoi/2022/bankline.geojson",
+      "size_bytes": 484677,
+      "sha256": "8629bc1d45d9207b15f5f89b77add7fbf10bf818b41b5339eb8ed9bfabdfefb4",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/primary_aoi/2023/bankline.geojson",
+      "size_bytes": 511961,
+      "sha256": "4dd8331ac28d8b1d7c09350a8738264a374380025745cde31c6485252d8ffc3c",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/primary_aoi/2024/bankline.geojson",
+      "size_bytes": 423232,
+      "sha256": "53b71b7130b3311dbc45b50eb00e16a547cad5dcebc75756ec4860ff87d4cd51",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/primary_aoi/2025/bankline.geojson",
+      "size_bytes": 479573,
+      "sha256": "203bb4ac69865bc609f89c2a7e31489b7e0ad95039d6d9079aa9c2b47ed91d5b",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/primary_aoi/2026/bankline.geojson",
+      "size_bytes": 468902,
+      "sha256": "bc01f09f0c8bb79df99e3ad106982de20177a0d463585dab4ee09fb70e6deee6",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/secondary_aoi/2019/bankline.geojson",
+      "size_bytes": 397404,
+      "sha256": "667b47c5e07c25b10de5b62aa54e3215a7db3f90f421db02719b6e85f3d4f9ff",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/secondary_aoi/2020/bankline.geojson",
+      "size_bytes": 294603,
+      "sha256": "3547dba3275c666b08a6aac0d76e3a734553a6e6b4cb22dfffa43adadd1b8941",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/secondary_aoi/2021/bankline.geojson",
+      "size_bytes": 679572,
+      "sha256": "aa42692fd1bfbcf0282a29747585aa0fe410ddbd92aa1e8a1972dc92dd7a7ded",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/secondary_aoi/2022/bankline.geojson",
+      "size_bytes": 430539,
+      "sha256": "9161cfa7443540a8b024ef509ca14a1e51587d019e3241d2e80555bba8ca5334",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/secondary_aoi/2023/bankline.geojson",
+      "size_bytes": 238248,
+      "sha256": "4aee57c6a05a3b904e18bd9c5f415a3e86e7dac7efe4e1b7a9f5d6272f961b09",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/secondary_aoi/2024/bankline.geojson",
+      "size_bytes": 271150,
+      "sha256": "93722d4f7b908d5d19006ce1f523c1d197ec3e34b5ee9f414ff1dfe167080422",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/secondary_aoi/2025/bankline.geojson",
+      "size_bytes": 392871,
+      "sha256": "d6e460761a808e35d50bf6eab297df14358b827995070216410c2d5f2aea7399",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_banklines_geojson",
+      "path": "data/processed/secondary_aoi/2026/bankline.geojson",
+      "size_bytes": 322273,
+      "sha256": "8ec18d26a01f0fe1ff16844ca84e5094d62cc93e3bc37e9616e8d3f88e7d2663",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_transect_vectors_and_csvs",
+      "path": "data/processed/primary_aoi/transects.geojson",
+      "size_bytes": 330123,
+      "sha256": "11648fb008aed8039c7322236b27097e6859fa684e4c7797628f94196b71ae3d",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_transect_vectors_and_csvs",
+      "path": "data/processed/primary_aoi/transect_results.csv",
+      "size_bytes": 422580,
+      "sha256": "a52425bb8895f722d21d264090827b7aa548390115c98866f0aa3e6dee93361c",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_transect_vectors_and_csvs",
+      "path": "data/processed/primary_aoi/transect_trends.csv",
+      "size_bytes": 94459,
+      "sha256": "a440e0e54bb5caf9b474baf65a406aa411d357b76682cc56b303c477db858448",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_transect_vectors_and_csvs",
+      "path": "data/processed/secondary_aoi/transects.geojson",
+      "size_bytes": 150620,
+      "sha256": "0cbc12d6a99c370bf3bcd16942dc109267c2914ce49eff180da1d95c08f22ca7",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_transect_vectors_and_csvs",
+      "path": "data/processed/secondary_aoi/transect_results.csv",
+      "size_bytes": 286233,
+      "sha256": "3d7a0b4bff1519918dcd2c6d2c1a855d402087b9850bd18ed382e1536894df2b",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_transect_vectors_and_csvs",
+      "path": "data/processed/secondary_aoi/transect_trends.csv",
+      "size_bytes": 43212,
+      "sha256": "ea5caa0dc80f79364caa3439650deed8a6f29fc1d2e457a44d344883f8f61432",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2019_2020_mc_change_mask.tif",
+      "size_bytes": 128494,
+      "sha256": "a55a991aabe085536a2c366dd03f4bb30f2db8236b986a08427fa5837535b1fb",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2019_2020_mc_prob_mean.tif",
+      "size_bytes": 10506615,
+      "sha256": "7fe0ae561bceb373c8b71f4559df0662ed433d6fb6d2680a3d993b98888d5a71",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2019_2020_mc_uncertainty_var.tif",
+      "size_bytes": 11105736,
+      "sha256": "3a89adbdbbd765e795862f990e2e7045eea833c85c27dd30d5bb8780a2863651",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2020_2021_mc_change_mask.tif",
+      "size_bytes": 150504,
+      "sha256": "79990fbee17e1043526bed0f234a60388580152b905666f66ff7d3e19067c6f7",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2020_2021_mc_prob_mean.tif",
+      "size_bytes": 10479106,
+      "sha256": "a25045ca0fad5cc280b946c7c021b99dda08227fbda96bff3abc52712dd434dc",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2020_2021_mc_uncertainty_var.tif",
+      "size_bytes": 11135623,
+      "sha256": "94372e28ef1f43bd5d117265c4e99bc7d4d20b4d26fb2eeb9391eae241cc713f",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2021_2022_mc_change_mask.tif",
+      "size_bytes": 134174,
+      "sha256": "7d47e454ef797a772607c7e8cd0c1ffb43aa86ecd68c2da0a6dcfc7ba0c02d3c",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2021_2022_mc_prob_mean.tif",
+      "size_bytes": 10572792,
+      "sha256": "ae9ec72d3fe0ef29b3617e9b274449db9de9901bf03e0ee340ccb8de362c0e27",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2021_2022_mc_uncertainty_var.tif",
+      "size_bytes": 11119934,
+      "sha256": "0f3c4af208fbfb6ed4fab8c6bc1c02bce2697624fb4e207b45af09a3303c7c86",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2022_2023_mc_change_mask.tif",
+      "size_bytes": 120579,
+      "sha256": "db58333e1a6be57faade0617c6ad9b32e669d09d5aca541d2523f3ff502f6f94",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2022_2023_mc_prob_mean.tif",
+      "size_bytes": 10532476,
+      "sha256": "23fe85bba10659707478e7a338ffe612cb70844d6aef42d51b5db11f7a43a694",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2022_2023_mc_uncertainty_var.tif",
+      "size_bytes": 11067858,
+      "sha256": "bf4c4cf9221bf1116dcd6175588aca9742c4b1c093160d8a21c34b16897c26cb",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2023_2024_mc_change_mask.tif",
+      "size_bytes": 125764,
+      "sha256": "f7c1eafe6b1808ac341c64deccdfb15cf531dbb3e0e2af6593b8ab0676e4fd47",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2023_2024_mc_prob_mean.tif",
+      "size_bytes": 8940243,
+      "sha256": "549cdf422f02c5a08f3ebd564adb551621da139e02335cdde87ed6ebf4a2d16f",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2023_2024_mc_uncertainty_var.tif",
+      "size_bytes": 9394702,
+      "sha256": "3999198e4be24abbe1e0b7380d34c264dec41e3c9fcd703b56ca4b2667931757",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2024_2025_mc_change_mask.tif",
+      "size_bytes": 130269,
+      "sha256": "12b2ffd1bb4efff126138c5af66a4b8a3f591db9b5a7d2bbb4ab28896f7c66f5",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2024_2025_mc_prob_mean.tif",
+      "size_bytes": 8969690,
+      "sha256": "257472fce4418c850b731c658fa8ceab11cd52f99226755a854a3629ee52e4de",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2024_2025_mc_uncertainty_var.tif",
+      "size_bytes": 9436530,
+      "sha256": "f73b6f4ec6128ca1557c23c3fa2a3a4d652977a0311713dbf4c665f6f457d2cb",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2025_2026_mc_change_mask.tif",
+      "size_bytes": 119055,
+      "sha256": "d2add67e51c3598b24fde60a3f812847e6fc2b2bc49dfc77b1d6773ec4d5b801",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2025_2026_mc_prob_mean.tif",
+      "size_bytes": 10519631,
+      "sha256": "d9ec1776947091056687ff2be4fdf45f0708ad2ab37e09b2976212f2e71d1b28",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2025_2026_mc_uncertainty_var.tif",
+      "size_bytes": 11075935,
+      "sha256": "8bbe49c90717640cab75c4c66b1831338b02119ce22f34abd630de674098f873",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2019_2020_mc_change_mask.tif",
+      "size_bytes": 128097,
+      "sha256": "be8a676a64e0a35a49b81a3f180cf6c84e5b71ebd266155cc699f666b86acffb",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2019_2020_mc_prob_mean.tif",
+      "size_bytes": 10236418,
+      "sha256": "6017ef1b0b089b66570c3a2299aec088957ec40deb0d440154298c08c2a6b1aa",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2019_2020_mc_uncertainty_var.tif",
+      "size_bytes": 10780417,
+      "sha256": "1068854c19058f8eb42c313f4f28d21b51c1dcbb58e6021a3450e3422260b71f",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2020_2021_mc_change_mask.tif",
+      "size_bytes": 150499,
+      "sha256": "c4fafddf2e95fa66bab856f4adc10f9b872e359198cde7ba2978d6e43c3186a7",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2020_2021_mc_prob_mean.tif",
+      "size_bytes": 10144885,
+      "sha256": "3e13ff1f3555404b3ee2117c05c90ff287741909b29efd4b7d4ace0fcc22727f",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2020_2021_mc_uncertainty_var.tif",
+      "size_bytes": 10866788,
+      "sha256": "3d90b970be235e32f7ce27a3c40816ca16b9493dacb247aa49a1a91551ae5fb3",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2021_2022_mc_change_mask.tif",
+      "size_bytes": 130962,
+      "sha256": "fde2a6ee051a64245201e7afdc93f38835e88de94a83f780d60142f15a8db646",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2021_2022_mc_prob_mean.tif",
+      "size_bytes": 10349966,
+      "sha256": "62a6f770899db045f42faa02f0c92507af8c6814fe55c2416de18feba90dfaba",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2021_2022_mc_uncertainty_var.tif",
+      "size_bytes": 10848684,
+      "sha256": "a8941bd07bb0cf4374791fea70b96498e0f2937842eab6f1545de222c2274594",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2022_2023_mc_change_mask.tif",
+      "size_bytes": 121719,
+      "sha256": "9a3c693ff37f5d99580f229d34f8a0341d84a9466a74f7518c222355b19d397d",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2022_2023_mc_prob_mean.tif",
+      "size_bytes": 10325491,
+      "sha256": "a60691c1a8fc88abe770745198c7019408f97d9d7df409617fd9c00f656c13e7",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2022_2023_mc_uncertainty_var.tif",
+      "size_bytes": 10864460,
+      "sha256": "f4b36bbd438716fb2249bfa2755becf0e701ef4e4ec45f8ed7232ec52162aee2",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2023_2024_mc_change_mask.tif",
+      "size_bytes": 123578,
+      "sha256": "18d79d9d704054fdda45443e9633276316f8c5a529192e20d35c9d72013e0f0e",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2023_2024_mc_prob_mean.tif",
+      "size_bytes": 10311603,
+      "sha256": "490845924462d5375c618d677e3f4577c078177759510b276b735f211a9481d4",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2023_2024_mc_uncertainty_var.tif",
+      "size_bytes": 10875897,
+      "sha256": "c5f14162b2aa866a1dbf0462ca5aa479de629f504447a667f3ae50575ef6ae2d",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2024_2025_mc_change_mask.tif",
+      "size_bytes": 129793,
+      "sha256": "53da2d36cf638b2715cb73f28485900585e3f026ec8591b50835e25a4b913705",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2024_2025_mc_prob_mean.tif",
+      "size_bytes": 10394038,
+      "sha256": "8d8fd5fa35cab48fb5b39252cefb85ac0513b73a9f1ff3ad436525e051df5927",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2024_2025_mc_uncertainty_var.tif",
+      "size_bytes": 10921843,
+      "sha256": "0b77fb2a702649b8ee992859693136898d2c546333d0ddb5d06989885b2e9d76",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2025_2026_mc_change_mask.tif",
+      "size_bytes": 121875,
+      "sha256": "edf0f47b9cdedd4c507a0647eee5cce83d54d8822b0bfaf62cb99693b3fe4178",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2025_2026_mc_prob_mean.tif",
+      "size_bytes": 10304666,
+      "sha256": "e1004786adb8b695dc833cf704a25970ad25493512a4e560e292bf0ef2af7405",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_rasters_tif",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2025_2026_mc_uncertainty_var.tif",
+      "size_bytes": 10849280,
+      "sha256": "a37ea6704a0947f140a30fbda8eea039fd332757d4b30a6e4c0ab201aa339300",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2019_2020_inference_report.json",
+      "size_bytes": 772,
+      "sha256": "af44e376f61f37229ce2fb214e2fdf481232023cda5d85d242398e14702b3f32",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2020_2021_inference_report.json",
+      "size_bytes": 943,
+      "sha256": "fb196be03700e742f5cea83ce05d1dfd060d51d5e38706ba1a2646de7155af9e",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2021_2022_inference_report.json",
+      "size_bytes": 770,
+      "sha256": "b3e4031465eb106f675552870666b705f85f96f4cf8c62e44d5e981a1c8bac75",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2022_2023_inference_report.json",
+      "size_bytes": 770,
+      "sha256": "86f1b9178d2acc28022b3e3f463610e362d93e57ec64588bbd06ac27ab8ea289",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2023_2024_inference_report.json",
+      "size_bytes": 770,
+      "sha256": "6022401c611e5574321cece305460a195c80030c60b65dd056bd9020cc7d79e8",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2024_2025_inference_report.json",
+      "size_bytes": 769,
+      "sha256": "22b77d7885c0779f07be26fb60d5b2ff9fe184aee25fcffbf26473f03318c894",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/primary_aoi_2025_2026_inference_report.json",
+      "size_bytes": 773,
+      "sha256": "ae225407481cf7b2f5455341e04900805b42f831eed89bc5f08a7ba37fa880f0",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2019_2020_inference_report.json",
+      "size_bytes": 781,
+      "sha256": "b564d2c2f3a4480eb616607598c6ca81a5629aae51eb955cd6f29e9bd847e4c5",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2020_2021_inference_report.json",
+      "size_bytes": 951,
+      "sha256": "c96e6630488cbfb1fc67d119080ca5f994fbe64027e22d95e6278ff64de8567f",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2021_2022_inference_report.json",
+      "size_bytes": 779,
+      "sha256": "1609d430bd336957cfd107980c011afddb3245897f6deacda258edc27e5da6e0",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2022_2023_inference_report.json",
+      "size_bytes": 780,
+      "sha256": "bbba71ad694c6f99f84d9e277ac398985eb30eacd65eece77ba5ee49b49b2412",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2023_2024_inference_report.json",
+      "size_bytes": 780,
+      "sha256": "2561512f006edff6c8c902d55cbcf3a7fb3ac7918ea3ad49dd3d0dd48e892237",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2024_2025_inference_report.json",
+      "size_bytes": 779,
+      "sha256": "a5d9069cb880daf76dc8ad1c663fd34a05f181c7c315bf9283b5ad98eafa5823",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_onnx_mc_reports_json",
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2025_2026_inference_report.json",
+      "size_bytes": 780,
+      "sha256": "414f9f4c6e6437d06588bfdfffacaa3b67e9e1d0011ce2c2b936a8486c8d77f7",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_models_and_inference_code",
+      "path": "models/siamese_unet_best.onnx",
+      "size_bytes": 61677417,
+      "sha256": "f1ca87ee8b13858e3d29feea5e6289aee108362c5c113edbbe9bb3dec0018e99",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_models_and_inference_code",
+      "path": "models/siamese_unet_best.pt",
+      "size_bytes": 61681499,
+      "sha256": "eb15190ecd5422c9df850634fa7f8ed042409c2547efe451e44e4d0f0b331532",
+      "storage": "gitignored_external_transfer"
+    },
+    {
+      "group": "role2_models_and_inference_code",
+      "path": "models/training_history.json",
+      "size_bytes": 9342,
+      "sha256": "90dbe0ea4adb8b4d815f2be02ad24001c0733f8b12375b7d0142b84bee477654",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_models_and_inference_code",
+      "path": "models/training_curves_and_val_preds.png",
+      "size_bytes": 151952,
+      "sha256": "1ab54fdf9e98712324455dde23c7104935f43b837a1858498e814b1ec69916f5",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role2_models_and_inference_code",
+      "path": "src/onnx_mc_dropout_infer.py",
+      "size_bytes": 9770,
+      "sha256": "69d185135a65ec488ea21e5d9f191c887101b9ce8e0ef28531b10fd494879a7e",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role3_sensor_attribution_csvs",
+      "path": "data/processed/primary_aoi/transect_sensor_attribution.csv",
+      "size_bytes": 141801,
+      "sha256": "49a5cacf501040c6ba1db3d62b5164d2186c397d29a3d7739958c1af693d1294",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role3_sensor_attribution_csvs",
+      "path": "data/processed/secondary_aoi/transect_sensor_attribution.csv",
+      "size_bytes": 65037,
+      "sha256": "e339e6f31d9acd0d58f5894e7fd4f58d29d0123e566c9fa45004dc0bebd36a73",
+      "storage": "git_tracked"
+    },
+    {
+      "group": "role3_sensor_attribution_csvs",
+      "path": "src/sensor_attribution.py",
+      "size_bytes": 5798,
+      "sha256": "ad7c8855586df64f9cb4622dedef7a3a366fdc0b0de2df75ecf1c300de2c05f9",
+      "storage": "git_tracked"
+    }
+  ]
+}
