@@ -1,3 +1,4 @@
+from fastapi import HTTPException
 import numpy as np
 import onnxruntime as ort
 
@@ -18,8 +19,14 @@ INPUT_NAME = session.get_inputs()[0].name
 
 
 def predict(rows):
+    if not rows:
+        return []
     x = np.array([[r[f] for f in FEATURES] for r in rows], dtype=np.float32)
+    if not np.isfinite(x).all():
+        raise HTTPException(status_code=422, detail='Feature values must be finite float32')
     out = session.run(None, {INPUT_NAME: x})[0]
+    if not np.isfinite(out).all():
+        raise HTTPException(status_code=422, detail='Non-finite model score')
     return [round(float(v), 3) for v in out.flatten()]
 
 

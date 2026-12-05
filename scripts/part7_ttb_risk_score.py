@@ -139,5 +139,33 @@ def main():
     print(json.dumps(summary, indent=2))
 
 
+
+
+def enrich_osm_exposure(
+    risk_geojson="data/cache/risk_ttb/segment_ttb_risk.geojson",
+    risk_csv="data/cache/risk_ttb/segment_ttb_risk.csv",
+    osm_geojson="data/cache/osm/rural_assets_2km.geojson",
+    buffer_m=1500.0,
+):
+    from pathlib import Path
+    import geopandas as gpd
+    rp, op = Path(risk_geojson), Path(osm_geojson)
+    if not rp.exists() or not op.exists():
+        return
+    seg, osm = gpd.read_file(rp), gpd.read_file(op)
+    seg = seg.set_crs("EPSG:32645") if seg.crs is None else seg.to_crs("EPSG:32645")
+    osm = osm.set_crs("EPSG:32645") if osm.crs is None else osm.to_crs("EPSG:32645")
+    cat = "asset_category" if "asset_category" in osm.columns else None
+    res = osm[osm[cat] == "residential_building"] if cat else osm.iloc[0:0]
+    crit = osm[osm[cat].isin(["school", "health_facility"])] if cat else osm.iloc[0:0]
+    bufs = seg.geometry.buffer(buffer_m)
+    seg["exposed_households"] = [int(res.intersects(b).sum()) for b in bufs]
+    seg["critical_facilities"] = [int(crit.intersects(b).sum()) for b in bufs]
+    seg.to_file(rp, driver="GeoJSON")
+    if Path(risk_csv).exists():
+        seg.drop(columns=["geometry"]).to_csv(risk_csv, index=False)
+    print(f"Enriched OSM exposure: households={int(seg['exposed_households'].sum())}, facilities={int(seg['critical_facilities'].sum())}")
+
 if __name__ == "__main__":
     main()
+    enrich_osm_exposure()

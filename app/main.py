@@ -1,3 +1,6 @@
+from pathlib import Path
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
 from fastapi import FastAPI
 
 from app.config import settings
@@ -27,9 +30,6 @@ app.include_router(reports.router)
 app.include_router(model.router)
 
 
-@app.get("/")
-def home():
-    return {"message": "Apollo API is running"}
 
 
 @app.get("/health")
@@ -40,3 +40,17 @@ def health():
 @app.get("/config")
 def show_config():
     return settings
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+_INDEX_HTML = Path(__file__).resolve().parent / "static" / "index.html"
+
+
+@app.get("/", include_in_schema=False)
+def serve_command_surface():
+    return FileResponse(_INDEX_HTML)

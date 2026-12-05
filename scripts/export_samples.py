@@ -11,13 +11,16 @@ out.mkdir(parents=True, exist_ok=True)
 
 for name, url in {
     "priority": "/priority",
-    "segment": "/priority/SEG-001",
+    "segment": f"/priority/{client.get('/priority').json()[0]['segment_id']}",
     "layers_segments": "/layers/segments",
     "analytics_summary": "/analytics/summary",
     "model_info": "/model/info",
     "thresholds": "/recalibration/thresholds",
 }.items():
+    resp = client.get(url)
+    if resp.status_code != 200:
+        raise SystemExit(f"{url} returned {resp.status_code}")
     (out / f"{name}.json").write_text(
-        json.dumps(client.get(url).json(), indent=2), encoding="utf-8"
+        json.dumps(resp.json(), indent=2), encoding="utf-8"
     )
     print("saved", name)
