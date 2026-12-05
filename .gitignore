@@ -10,6 +10,7 @@ data/cache/**
 
 # Large raster GeoTIFFs (regeneratable) — keep .geojson and .csv deliverables tracked
 data/processed/**/*.tif
+outputs/**/*.tif
 
 # Large processed PNGs except key review figures
 data/processed/**/*.png

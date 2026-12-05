@@ -1,0 +1,31 @@
+{
+  "aoi": "secondary_aoi",
+  "t1": 2023,
+  "t2": 2024,
+  "raster_shape": [
+    1501,
+    1509
+  ],
+  "stride": 64,
+  "n_tiles": 529,
+  "mc_passes": 10,
+  "total_forward_passes": 5290,
+  "cpu_wall_clock_sec": 7.785,
+  "erosion_pixels_pred": 91902,
+  "mean_uncertainty_var": 0.0012779415119439363,
+  "p95_uncertainty_var": 0.0004534127947408706,
+  "outputs": {
+    "mean_prob_tif": {
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2023_2024_mc_prob_mean.tif",
+      "bytes": 10311603
+    },
+    "uncertainty_var_tif": {
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2023_2024_mc_uncertainty_var.tif",
+      "bytes": 10875897
+    },
+    "change_mask_tif": {
+      "path": "outputs/part9_onnx_mc/secondary_aoi_2023_2024_mc_change_mask.tif",
+      "bytes": 123578
+    }
+  }
+}
