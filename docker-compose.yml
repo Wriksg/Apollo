@@ -4,6 +4,8 @@ services:
     ports:
       - "8000:8000"
     volumes:
+      - ./data:/apollo/data
+      - ./models:/apollo/models
       - apollo_db:/apollo/data/db
     restart: unless-stopped
 
