@@ -22,3 +22,4 @@ models/*.onnx
 *.zip
 reports/
 data/verification.db
+data/db/
