@@ -22,3 +22,6 @@ data/ml/*.npz
 models/*.npz
 models/*.pt
 models/*.onnx
+
+# External handoff & temporary archives
+*.zip

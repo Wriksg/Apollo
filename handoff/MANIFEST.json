@@ -8,10 +8,10 @@
     "total_artifacts": 246,
     "total_bytes": 1879125142,
     "total_mb": 1879.13,
-    "git_tracked_artifacts": 45,
-    "gitignored_external_artifacts": 201,
-    "gitignored_external_bytes": 1848894272,
-    "gitignored_external_mb": 1848.89
+    "git_tracked_artifacts": 42,
+    "gitignored_external_artifacts": 204,
+    "gitignored_external_bytes": 1870659505,
+    "gitignored_external_mb": 1870.66
   },
   "groups": {
     "role2_cached_rasters_tif": {
@@ -1344,21 +1344,21 @@
       "path": "outputs/part9_onnx_mc/primary_aoi_2020_2021_mc_change_mask.tif",
       "size_bytes": 150504,
       "sha256": "79990fbee17e1043526bed0f234a60388580152b905666f66ff7d3e19067c6f7",
-      "storage": "git_tracked"
+      "storage": "gitignored_external_transfer"
     },
     {
       "group": "role2_onnx_mc_rasters_tif",
       "path": "outputs/part9_onnx_mc/primary_aoi_2020_2021_mc_prob_mean.tif",
       "size_bytes": 10479106,
       "sha256": "a25045ca0fad5cc280b946c7c021b99dda08227fbda96bff3abc52712dd434dc",
-      "storage": "git_tracked"
+      "storage": "gitignored_external_transfer"
     },
     {
       "group": "role2_onnx_mc_rasters_tif",
       "path": "outputs/part9_onnx_mc/primary_aoi_2020_2021_mc_uncertainty_var.tif",
       "size_bytes": 11135623,
       "sha256": "94372e28ef1f43bd5d117265c4e99bc7d4d20b4d26fb2eeb9391eae241cc713f",
-      "storage": "git_tracked"
+      "storage": "gitignored_external_transfer"
     },
     {
       "group": "role2_onnx_mc_rasters_tif",
