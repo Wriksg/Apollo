@@ -609,7 +609,7 @@
     <div class="flex items-center justify-between border-b border-white/10 pb-2.5">
       <div>
         <div class="micro-label text-zinc-200">Inland Road Chokepoints</div>
-        <div class="text-[10px] font-mono-tabular text-zinc-500 mt-0.5">2,008 nodes · 472 directed edges</div>
+        <div class="text-[10px] font-mono-tabular text-zinc-500 mt-0.5">2,008 nodes · 119 directed edges</div>
       </div>
       <span class="text-[10px] font-mono-tabular px-1.5 py-0.5 rounded bg-white/10 text-zinc-200">TOP 5</span>
     </div>
@@ -639,23 +639,23 @@
     <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 mb-4">
       <div class="p-2.5 rounded-lg bg-white/[0.04] border border-white/10">
         <div class="text-[9px] uppercase tracking-[0.1em] text-zinc-400">Mean IoU</div>
-        <div class="mt-1 text-lg font-semibold font-mono-tabular text-white">0.8993</div>
+        <div class="mt-1 text-lg font-semibold font-mono-tabular text-white">0.6916</div>
       </div>
       <div class="p-2.5 rounded-lg bg-white/[0.04] border border-white/10">
         <div class="text-[9px] uppercase tracking-[0.1em] text-zinc-400">Median IoU</div>
-        <div class="mt-1 text-lg font-semibold font-mono-tabular text-zinc-100">0.8968</div>
+        <div class="mt-1 text-lg font-semibold font-mono-tabular text-zinc-100">0.7322</div>
       </div>
       <div class="p-2.5 rounded-lg bg-white/[0.04] border border-white/10">
         <div class="text-[9px] uppercase tracking-[0.1em] text-zinc-400">Mean Error</div>
-        <div class="mt-1 text-lg font-semibold font-mono-tabular text-zinc-100">6.58 m</div>
+        <div class="mt-1 text-lg font-semibold font-mono-tabular text-zinc-100">155.91 m</div>
       </div>
       <div class="p-2.5 rounded-lg bg-white/[0.04] border border-white/10">
         <div class="text-[9px] uppercase tracking-[0.1em] text-zinc-400">Median Error</div>
-        <div class="mt-1 text-lg font-semibold font-mono-tabular text-white">4.24 m</div>
+        <div class="mt-1 text-lg font-semibold font-mono-tabular text-white">109.09 m</div>
       </div>
       <div class="col-span-2 sm:col-span-1 p-2.5 rounded-lg bg-white/[0.07] border border-white/20">
         <div class="text-[9px] uppercase tracking-[0.1em] text-zinc-300">Lead Time</div>
-        <div class="mt-1 text-lg font-semibold font-mono-tabular text-white">14.0 mo</div>
+        <div class="mt-1 text-lg font-semibold font-mono-tabular text-white">36.0 mo</div>
       </div>
     </div>
 
@@ -1299,10 +1299,10 @@
         backtestChart = new Chart(ctx, {
           type: 'bar',
           data: {
-            labels: ['0–2m', '2–4m', '4–6m', '6–8m', '8–10m', '10–14m', '14m+'],
+            labels: ["0\u201310m", "10\u201325m", "25\u201350m", "50\u2013100m", "100\u2013200m", "200\u2013400m", "400m+"],
             datasets: [{
               label: 'Segments (2019–2023 Blind Holdout)',
-              data: [38, 56, 44, 28, 17, 11, 6],
+              data: [12, 19, 18, 46, 44, 44, 17],
               backgroundColor: [
                 'rgba(255,255,255,0.88)',
                 'rgba(255,255,255,0.95)',
