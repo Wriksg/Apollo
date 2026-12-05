@@ -33,11 +33,15 @@ def load_segments():
         lon, lat = _TO_WGS84.transform(mid.x, mid.y)
 
         ttb_years = float(props.get("ttb_years", 0.0))
-        if "uncertainty" not in props or props.get("uncertainty") is None:
-            logger.warning("Missing 'uncertainty' property on %s; defaulting uncertainty=0.2", props.get("unit_id"))
+        p = props.get("mk_p_value")
+        if p is None:
+            logger.warning("Missing 'mk_p_value' on %s; defaulting uncertainty=0.2", props.get("unit_id"))
             uncertainty = 0.2
         else:
-            uncertainty = float(props["uncertainty"])
+            # Lower p-value = statistically stronger erosion trend = lower uncertainty.
+            # Clamp p into [0.0001, 0.5] before scaling so uncertainty stays in a sane [0.05, 0.5] band.
+            p_clamped = max(0.0001, min(0.5, float(p)))
+            uncertainty = round(0.05 + 0.45 * (p_clamped / 0.5), 3)
         confidence = round(max(0.0, min(1.0, 1.0 - uncertainty)), 3)
 
         segments.append({
