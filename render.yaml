@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: apollo
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8000"
+      - key: PYTHON_VERSION
+        value: 3.13.13
