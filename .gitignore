@@ -1,5 +1,6 @@
 # Python & virtual environments
 __pycache__/
+<<<<<<< HEAD
 *.py[cod]
 *$py.class
 .venv/
@@ -25,3 +26,7 @@ models/*.onnx
 
 # External handoff & temporary archives
 *.zip
+=======
+reports/
+data/verification.db
+>>>>>>> origin/role3-backend
