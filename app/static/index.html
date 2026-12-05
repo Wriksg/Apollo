@@ -454,7 +454,7 @@
         <div class="p-3 rounded-lg bg-white/[0.03] border border-white/[0.08]">
           <div class="micro-label">ONNX Risk</div>
           <div id="insp-onnx" class="mt-1 text-xl font-semibold font-mono-tabular text-white">0.846</div>
-          <div id="insp-sigma" class="text-[10px] text-zinc-400 font-mono-tabular mt-0.5">MC σ² 0.014</div>
+          <div id="insp-sigma" class="text-[10px] text-zinc-400 font-mono-tabular mt-0.5">Uniform prior (no uncertainty field) · proxy σ² 0.014</div>
         </div>
         <div class="p-3 rounded-lg bg-white/[0.03] border border-white/[0.08]">
           <div class="micro-label">Composite Risk</div>
@@ -1202,7 +1202,7 @@
         document.getElementById('insp-coords').textContent = `${u.lat.toFixed(4)}°N, ${u.lng.toFixed(4)}°E`;
         document.getElementById('insp-ttb').textContent = `${u.time_to_breach_hours.toFixed(1)}h`;
         document.getElementById('insp-onnx').textContent = u.onnx_risk.toFixed(3);
-        document.getElementById('insp-sigma').textContent = `MC σ² ${u.uncertainty_sigma.toFixed(3)}`;
+        document.getElementById('insp-sigma').textContent = `Uniform prior (no uncertainty field) · proxy σ² ${u.uncertainty_sigma.toFixed(3)}`;
         document.getElementById('insp-comp').textContent = u.composite_risk.toFixed(4);
         document.getElementById('insp-mkp').textContent = u.mk_p.toFixed(4);
         document.getElementById('insp-slope').textContent = `${u.retreat_slope.toFixed(1)} m/yr`;

@@ -41,6 +41,6 @@
   },
   "caveats": [
     "Bankline segments originate from 200 real Role 1 Mann-Kendall eroding transects (sentinel2_ndwi_mann_kendall_2019_2023) projected onto 2023/bankline.geojson.",
-    "Part 9 backtest runs in empirical_holdout mode against observed Role 1 Observed Role 1 2026 bankline (data/processed/primary_aoi/2026/bankline.geojson) (mean IoU=0.6916, median error=109.09 m)."
+    "Part 9 backtest uses per-transect LINESTRING normals in empirical_holdout mode against observed Observed Role 1 2026 bankline (data/processed/primary_aoi/2026/bankline.geojson) (mean IoU=0.8192, median error=57.99 m)."
   ]
 }

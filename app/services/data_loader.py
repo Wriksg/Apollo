@@ -1,4 +1,7 @@
 import json
+import logging
+
+logger = logging.getLogger(__name__)
 from pyproj import Transformer
 from shapely.geometry import shape
 
@@ -30,7 +33,11 @@ def load_segments():
         lon, lat = _TO_WGS84.transform(mid.x, mid.y)
 
         ttb_years = float(props.get("ttb_years", 0.0))
-        uncertainty = float(props.get("uncertainty", 0.2))
+        if "uncertainty" not in props or props.get("uncertainty") is None:
+            logger.warning("Missing 'uncertainty' property on %s; defaulting uncertainty=0.2", props.get("unit_id"))
+            uncertainty = 0.2
+        else:
+            uncertainty = float(props["uncertainty"])
         confidence = round(max(0.0, min(1.0, 1.0 - uncertainty)), 3)
 
         segments.append({
