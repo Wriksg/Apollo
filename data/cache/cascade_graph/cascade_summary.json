@@ -1,98 +1,98 @@
 {
-  "total_nodes": 2179,
-  "total_edges": 10302,
+  "total_nodes": 2008,
+  "total_edges": 119,
   "iterations": 3,
   "alpha": 0.65,
   "top_10_inland_cascade_nodes": [
     {
-      "node_id": "asset::road_way_1133362706",
+      "node_id": "asset::road_way_1133040514",
       "node_type": "road_segment",
-      "label": "road_1133362706",
+      "label": "road_1133040514",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 5.07955,
-      "cascade_gain": 5.07955
+      "cascade_score": 0.711502,
+      "cascade_gain": 0.711502
     },
     {
-      "node_id": "asset::road_way_1133355487",
+      "node_id": "asset::road_way_1133031594",
       "node_type": "road_segment",
-      "label": "road_1133355487",
+      "label": "road_1133031594",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 5.025917,
-      "cascade_gain": 5.025917
+      "cascade_score": 0.297335,
+      "cascade_gain": 0.297335
     },
     {
-      "node_id": "asset::road_way_1132742760",
+      "node_id": "asset::road_way_991206743",
       "node_type": "road_segment",
-      "label": "road_1132742760",
+      "label": "road_991206743",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 4.812085,
-      "cascade_gain": 4.812085
+      "cascade_score": 0.293632,
+      "cascade_gain": 0.293632
     },
     {
-      "node_id": "asset::road_way_1133354049",
+      "node_id": "asset::road_way_1133031595",
       "node_type": "road_segment",
-      "label": "road_1133354049",
+      "label": "road_1133031595",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 4.811117,
-      "cascade_gain": 4.811117
+      "cascade_score": 0.183414,
+      "cascade_gain": 0.183414
     },
     {
-      "node_id": "asset::road_way_1133119716",
+      "node_id": "asset::road_way_1132716755",
       "node_type": "road_segment",
-      "label": "road_1133119716",
+      "label": "road_1132716755",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 4.735782,
-      "cascade_gain": 4.735782
+      "cascade_score": 0.182721,
+      "cascade_gain": 0.182721
     },
     {
-      "node_id": "asset::road_way_1133353640",
+      "node_id": "asset::road_way_1132727841",
       "node_type": "road_segment",
-      "label": "road_1133353640",
+      "label": "road_1132727841",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 4.57001,
-      "cascade_gain": 4.57001
+      "cascade_score": 0.000657,
+      "cascade_gain": 0.000657
     },
     {
-      "node_id": "asset::road_way_1132744045",
-      "node_type": "road_segment",
-      "label": "road_1132744045",
-      "in_low_hand_basin": true,
+      "node_id": "asset::health_facility_node_7079023510",
+      "node_type": "critical_facility",
+      "label": "MMRI Nursing Home",
+      "in_low_hand_basin": false,
       "base_score": 0.0,
-      "cascade_score": 4.493525,
-      "cascade_gain": 4.493525
+      "cascade_score": 0.0,
+      "cascade_gain": 0.0
     },
     {
-      "node_id": "asset::road_way_1133355491",
-      "node_type": "road_segment",
-      "label": "road_1133355491",
-      "in_low_hand_basin": true,
+      "node_id": "asset::health_facility_node_7199769580",
+      "node_type": "critical_facility",
+      "label": "Araidanga Hospital",
+      "in_low_hand_basin": false,
       "base_score": 0.0,
-      "cascade_score": 4.441344,
-      "cascade_gain": 4.441344
+      "cascade_score": 0.0,
+      "cascade_gain": 0.0
     },
     {
-      "node_id": "asset::road_way_1133354047",
-      "node_type": "road_segment",
-      "label": "road_1133354047",
-      "in_low_hand_basin": true,
+      "node_id": "asset::health_facility_node_7199771150",
+      "node_type": "critical_facility",
+      "label": "Manikchak RH",
+      "in_low_hand_basin": false,
       "base_score": 0.0,
-      "cascade_score": 4.364483,
-      "cascade_gain": 4.364483
+      "cascade_score": 0.0,
+      "cascade_gain": 0.0
     },
     {
-      "node_id": "asset::road_way_1133119715",
-      "node_type": "road_segment",
-      "label": "road_1133119715",
-      "in_low_hand_basin": true,
+      "node_id": "asset::health_facility_node_7666886962",
+      "node_type": "critical_facility",
+      "label": "Razia Clinic",
+      "in_low_hand_basin": false,
       "base_score": 0.0,
-      "cascade_score": 4.344258,
-      "cascade_gain": 4.344258
+      "cascade_score": 0.0,
+      "cascade_gain": 0.0
     }
   ],
   "outputs": {

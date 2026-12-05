@@ -1,0 +1,23 @@
+{
+  "segment_id": "GANGA_F0_T271_U000",
+  "river": "GANGA_F0_T271",
+  "time_to_breach_hours": 0.0,
+  "exposed_households": 1,
+  "critical_facilities": 2,
+  "confidence": 0.8,
+  "lat": 25.027228,
+  "lon": 87.964224,
+  "unit_id": "GANGA_F0_T271_U000",
+  "parent_segment_id": "GANGA_F0_T271",
+  "d_min_m": 0.0,
+  "v_s_m_per_yr": 69.55,
+  "mk_p_value": 0.0008,
+  "ttb_years": 0.0,
+  "asset_density_local_km2": 19.0986,
+  "low_hand_area_km2": 53.478646,
+  "composite_risk_score": 0.78,
+  "is_pre_monsoon_emergency": true,
+  "alert_level": "RED_PRE_MONSOON_EMERGENCY",
+  "priority_rank": 1,
+  "source": "sentinel2_ndwi_mann_kendall_2019_2023"
+}

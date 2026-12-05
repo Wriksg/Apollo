@@ -4,24 +4,22 @@ __pycache__/
 *$py.class
 .venv/
 venv/
-
 # Raw STAC/scene cache (fully regeneratable)
 data/cache/**
-
 # Large raster GeoTIFFs (regeneratable) — keep .geojson and .csv deliverables tracked
 data/processed/**/*.tif
 outputs/**/*.tif
-
 # Large processed PNGs except key review figures
 data/processed/**/*.png
 !data/processed/transect_sanity_check_primary.png
 !data/processed/bankline_overlay_primary_all_years.png
-
 # Large ML patch archives & binary model weights (>50-700 MB; store in Drive/LFS)
 data/ml/*.npz
 models/*.npz
 models/*.pt
 models/*.onnx
-
 # External handoff & temporary archives
 *.zip
+reports/
+data/verification.db
+data/db/

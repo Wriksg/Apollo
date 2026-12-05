@@ -1,0 +1,11 @@
+{
+  "model_file": "apollo_risk.onnx",
+  "input_name": "features",
+  "features": [
+    "time_to_breach_hours",
+    "exposed_households",
+    "critical_facilities",
+    "confidence"
+  ],
+  "segments_scored": 200
+}
