@@ -7,6 +7,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app ./app
 COPY data/segments.json ./data/segments.json
+COPY data/cache/risk_ttb/segment_ttb_risk.geojson ./data/cache/risk_ttb/segment_ttb_risk.geojson
 COPY models/apollo_risk.onnx ./models/apollo_risk.onnx
 COPY fonts ./fonts
 COPY config.yaml .

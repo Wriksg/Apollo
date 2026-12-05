@@ -1,49 +1,49 @@
 {
-  "total_units": 371,
-  "red_pre_monsoon_emergency_count": 90,
+  "total_units": 200,
+  "red_pre_monsoon_emergency_count": 23,
   "ttb_years_min": 0.0,
-  "ttb_years_median": 7.2076,
-  "composite_risk_score_max": 0.8647,
-  "composite_risk_score_median": 0.1693,
+  "ttb_years_median": 62.6721,
+  "composite_risk_score_max": 0.6901,
+  "composite_risk_score_median": 0.0007,
   "top_5_units": [
     {
       "priority_rank": 1,
-      "unit_id": "SYN_024_U015",
+      "unit_id": "GANGA_F0_T277_U000",
       "ttb_years": 0.0,
-      "mk_p_value": 0.0342,
-      "composite_risk_score": 0.8588,
+      "mk_p_value": 0.0008,
+      "composite_risk_score": 0.6901,
       "alert_level": "RED_PRE_MONSOON_EMERGENCY"
     },
     {
       "priority_rank": 2,
-      "unit_id": "SYN_018_U010",
+      "unit_id": "GANGA_F0_T271_U000",
       "ttb_years": 0.0,
-      "mk_p_value": 0.0124,
-      "composite_risk_score": 0.7882,
+      "mk_p_value": 0.0008,
+      "composite_risk_score": 0.6784,
       "alert_level": "RED_PRE_MONSOON_EMERGENCY"
     },
     {
       "priority_rank": 3,
-      "unit_id": "SYN_017_U013",
+      "unit_id": "GANGA_F0_T251_U000",
       "ttb_years": 0.0,
-      "mk_p_value": 0.0364,
-      "composite_risk_score": 0.7374,
+      "mk_p_value": 0.0187,
+      "composite_risk_score": 0.6544,
       "alert_level": "RED_PRE_MONSOON_EMERGENCY"
     },
     {
       "priority_rank": 4,
-      "unit_id": "SYN_024_U014",
+      "unit_id": "GANGA_F0_T253_U000",
       "ttb_years": 0.0,
-      "mk_p_value": 0.0342,
-      "composite_risk_score": 0.7315,
+      "mk_p_value": 0.0044,
+      "composite_risk_score": 0.6304,
       "alert_level": "RED_PRE_MONSOON_EMERGENCY"
     },
     {
       "priority_rank": 5,
-      "unit_id": "SYN_018_U009",
+      "unit_id": "GANGA_F0_T278_U000",
       "ttb_years": 0.0,
-      "mk_p_value": 0.0124,
-      "composite_risk_score": 0.7256,
+      "mk_p_value": 0.0008,
+      "composite_risk_score": 0.6209,
       "alert_level": "RED_PRE_MONSOON_EMERGENCY"
     }
   ],

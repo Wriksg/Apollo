@@ -1,98 +1,98 @@
 {
-  "total_nodes": 2179,
-  "total_edges": 10302,
+  "total_nodes": 2008,
+  "total_edges": 472,
   "iterations": 3,
   "alpha": 0.65,
   "top_10_inland_cascade_nodes": [
     {
-      "node_id": "asset::road_way_1133362706",
+      "node_id": "asset::road_way_1133040514",
       "node_type": "road_segment",
-      "label": "road_1133362706",
+      "label": "road_1133040514",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 5.07955,
-      "cascade_gain": 5.07955
+      "cascade_score": 0.918691,
+      "cascade_gain": 0.918691
     },
     {
-      "node_id": "asset::road_way_1133355487",
+      "node_id": "asset::road_way_991206743",
       "node_type": "road_segment",
-      "label": "road_1133355487",
+      "label": "road_991206743",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 5.025917,
-      "cascade_gain": 5.025917
+      "cascade_score": 0.448396,
+      "cascade_gain": 0.448396
     },
     {
-      "node_id": "asset::road_way_1132742760",
+      "node_id": "asset::road_way_1133031594",
       "node_type": "road_segment",
-      "label": "road_1132742760",
+      "label": "road_1133031594",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 4.812085,
-      "cascade_gain": 4.812085
+      "cascade_score": 0.402112,
+      "cascade_gain": 0.402112
     },
     {
-      "node_id": "asset::road_way_1133354049",
+      "node_id": "asset::road_way_1133034187",
       "node_type": "road_segment",
-      "label": "road_1133354049",
+      "label": "road_1133034187",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 4.811117,
-      "cascade_gain": 4.811117
+      "cascade_score": 0.271048,
+      "cascade_gain": 0.271048
     },
     {
-      "node_id": "asset::road_way_1133119716",
+      "node_id": "asset::road_way_1133031595",
       "node_type": "road_segment",
-      "label": "road_1133119716",
+      "label": "road_1133031595",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 4.735782,
-      "cascade_gain": 4.735782
+      "cascade_score": 0.262772,
+      "cascade_gain": 0.262772
     },
     {
-      "node_id": "asset::road_way_1133353640",
+      "node_id": "asset::road_way_1132716755",
       "node_type": "road_segment",
-      "label": "road_1133353640",
+      "label": "road_1132716755",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 4.57001,
-      "cascade_gain": 4.57001
+      "cascade_score": 0.261996,
+      "cascade_gain": 0.261996
     },
     {
-      "node_id": "asset::road_way_1132744045",
+      "node_id": "asset::road_way_1133034189",
       "node_type": "road_segment",
-      "label": "road_1132744045",
+      "label": "road_1133034189",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 4.493525,
-      "cascade_gain": 4.493525
+      "cascade_score": 0.238964,
+      "cascade_gain": 0.238964
     },
     {
-      "node_id": "asset::road_way_1133355491",
+      "node_id": "asset::road_way_1133032125",
       "node_type": "road_segment",
-      "label": "road_1133355491",
+      "label": "road_1133032125",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 4.441344,
-      "cascade_gain": 4.441344
+      "cascade_score": 0.188174,
+      "cascade_gain": 0.188174
     },
     {
-      "node_id": "asset::road_way_1133354047",
+      "node_id": "asset::road_way_1132742219",
       "node_type": "road_segment",
-      "label": "road_1133354047",
+      "label": "road_1132742219",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 4.364483,
-      "cascade_gain": 4.364483
+      "cascade_score": 0.161013,
+      "cascade_gain": 0.161013
     },
     {
-      "node_id": "asset::road_way_1133119715",
+      "node_id": "asset::road_way_1133040511",
       "node_type": "road_segment",
-      "label": "road_1133119715",
+      "label": "road_1133040511",
       "in_low_hand_basin": true,
       "base_score": 0.0,
-      "cascade_score": 4.344258,
-      "cascade_gain": 4.344258
+      "cascade_score": 0.157349,
+      "cascade_gain": 0.157349
     }
   ],
   "outputs": {
