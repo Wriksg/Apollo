@@ -1,0 +1,66 @@
+{
+  "2019": {
+    "mndwi_clipped_pixels": 0.0,
+    "ndvi_clipped_pixels": 0.0,
+    "pct_sar_fallback": 0.27626865474349316,
+    "fused_min": 0.0,
+    "fused_max": 1.0,
+    "fused_mean": 0.20738935470581055
+  },
+  "2020": {
+    "mndwi_clipped_pixels": 0.0,
+    "ndvi_clipped_pixels": 0.0,
+    "pct_sar_fallback": 0.05913118575211608,
+    "fused_min": 0.0,
+    "fused_max": 1.0,
+    "fused_mean": 0.21013577282428741
+  },
+  "2021": {
+    "mndwi_clipped_pixels": 0.0,
+    "ndvi_clipped_pixels": 0.0,
+    "pct_sar_fallback": 0.39268042281882154,
+    "fused_min": 0.0,
+    "fused_max": 1.0,
+    "fused_mean": 0.29050832986831665
+  },
+  "2022": {
+    "mndwi_clipped_pixels": 0.0,
+    "ndvi_clipped_pixels": 0.0,
+    "pct_sar_fallback": 0.05208126792772071,
+    "fused_min": 0.0,
+    "fused_max": 1.0,
+    "fused_mean": 0.23892620205879211
+  },
+  "2023": {
+    "mndwi_clipped_pixels": 0.0,
+    "ndvi_clipped_pixels": 0.0,
+    "pct_sar_fallback": 0.005463686313906404,
+    "fused_min": 0.0,
+    "fused_max": 1.0,
+    "fused_mean": 0.22921627759933472
+  },
+  "2024": {
+    "mndwi_clipped_pixels": 0.0,
+    "ndvi_clipped_pixels": 0.0,
+    "pct_sar_fallback": 16.2767621489912,
+    "fused_min": 0.0,
+    "fused_max": 1.0,
+    "fused_mean": 0.2440032809972763
+  },
+  "2025": {
+    "mndwi_clipped_pixels": 0.0,
+    "ndvi_clipped_pixels": 0.0,
+    "pct_sar_fallback": 0.015157323322450024,
+    "fused_min": 0.0,
+    "fused_max": 1.0,
+    "fused_mean": 0.27491500973701477
+  },
+  "2026": {
+    "mndwi_clipped_pixels": 0.0,
+    "ndvi_clipped_pixels": 0.0,
+    "pct_sar_fallback": 0.001233735619269188,
+    "fused_min": 0.0,
+    "fused_max": 1.0,
+    "fused_mean": 0.20216529071331024
+  }
+}

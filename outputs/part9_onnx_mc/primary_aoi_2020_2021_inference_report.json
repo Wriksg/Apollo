@@ -1,0 +1,31 @@
+{
+  "aoi": "primary_aoi",
+  "t1": 2020,
+  "t2": 2021,
+  "raster_shape": [
+    1503,
+    1510
+  ],
+  "stride": 64,
+  "n_tiles": 529,
+  "mc_passes": 10,
+  "total_forward_passes": 5290,
+  "cpu_wall_clock_sec": 247.555,
+  "erosion_pixels_pred": 145785,
+  "mean_uncertainty_var": 0.0012728379806503654,
+  "p95_uncertainty_var": 0.0005749947740696371,
+  "outputs": {
+    "mean_prob_tif": {
+      "path": "C:\\Users\\wriks\\Videos\\movies\\apollo_1\\outputs\\part9_onnx_mc\\primary_aoi_2020_2021_mc_prob_mean.tif",
+      "bytes": 10479106
+    },
+    "uncertainty_var_tif": {
+      "path": "C:\\Users\\wriks\\Videos\\movies\\apollo_1\\outputs\\part9_onnx_mc\\primary_aoi_2020_2021_mc_uncertainty_var.tif",
+      "bytes": 11135623
+    },
+    "change_mask_tif": {
+      "path": "C:\\Users\\wriks\\Videos\\movies\\apollo_1\\outputs\\part9_onnx_mc\\primary_aoi_2020_2021_mc_change_mask.tif",
+      "bytes": 150504
+    }
+  }
+}

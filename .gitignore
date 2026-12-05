@@ -1,26 +1,23 @@
-# Python virtual environments
-apollo_env/
-venv/
-
-# Python cache
+# Python & virtual environments
 __pycache__/
 *.py[cod]
+*$py.class
+.venv/
+venv/
 
-# Secrets
-.env
-.env.*
+# Raw STAC/scene cache (fully regeneratable)
+data/cache/**
 
-# OS files
-.DS_Store
-Thumbs.db
+# Large raster GeoTIFFs (regeneratable) — keep .geojson and .csv deliverables tracked
+data/processed/**/*.tif
 
-# Existing repository exclusions
-reports/
+# Large processed PNGs except key review figures
+data/processed/**/*.png
+!data/processed/transect_sanity_check_primary.png
+!data/processed/bankline_overlay_primary_all_years.png
 
-# Large raster and downloaded data
-*.tif
-*.tiff
-*.zip
-
-# FABDEM download cache
-data/cache/fabdem/dl_cache/
+# Large ML patch archives & binary model weights (>50-700 MB; store in Drive/LFS)
+data/ml/*.npz
+models/*.npz
+models/*.pt
+models/*.onnx

@@ -1,0 +1,376 @@
+{
+  "2019": {
+    "otsu_threshold": 0.443359375,
+    "closing_radius_used": 3,
+    "trim_1500m_applied": false,
+    "subpixel_contour_level": "otsu_threshold_on_continuous_fused_conf",
+    "num_water_blobs": 317,
+    "largest_blob_pct": 85.82260520390223,
+    "fragmented_flag": false,
+    "threshold_flag": false,
+    "min_length_threshold_used": 1000.0,
+    "min_post_trim_length_used": null,
+    "combined_noise_rule": "sr<0.3 AND cls7>=cls6 AND (fused-ref)>0.15",
+    "raw_outer_contour_count": 703,
+    "kept_baseline_length_only_count": 4,
+    "kept_stage1_count": 4,
+    "kept_segment_count": 4,
+    "kept_segment_lengths_m": [
+      56091.2,
+      22713.2,
+      8332.7,
+      1338.9
+    ],
+    "kept_segment_edges": [
+      "E->W",
+      "N->E",
+      "W->N",
+      "E->E"
+    ],
+    "kept_segment_straightness": [
+      0.2872,
+      0.4537,
+      0.4797,
+      0.6085
+    ],
+    "discarded_noise_count": 0,
+    "discarded_noise": [],
+    "subsegment_trimmed_count": 0,
+    "subsegment_trimmed": [],
+    "dropped_lt_500m_post_trim": 0,
+    "dropped_short_outer_count": 3,
+    "interior_island_count": 860,
+    "interior_island_lengths_m": [
+      20985.8,
+      9170.2,
+      6091.0,
+      2389.4,
+      2350.7
+    ]
+  },
+  "2020": {
+    "otsu_threshold": 0.458984375,
+    "closing_radius_used": 3,
+    "trim_1500m_applied": false,
+    "subpixel_contour_level": "otsu_threshold_on_continuous_fused_conf",
+    "num_water_blobs": 278,
+    "largest_blob_pct": 83.13953656581904,
+    "fragmented_flag": false,
+    "threshold_flag": false,
+    "min_length_threshold_used": 1000.0,
+    "min_post_trim_length_used": null,
+    "combined_noise_rule": "sr<0.3 AND cls7>=cls6 AND (fused-ref)>0.15",
+    "raw_outer_contour_count": 1023,
+    "kept_baseline_length_only_count": 3,
+    "kept_stage1_count": 3,
+    "kept_segment_count": 3,
+    "kept_segment_lengths_m": [
+      46940.9,
+      18045.4,
+      1283.0
+    ],
+    "kept_segment_edges": [
+      "E->N",
+      "N->E",
+      "W->W"
+    ],
+    "kept_segment_straightness": [
+      0.275,
+      0.5964,
+      0.1011
+    ],
+    "discarded_noise_count": 0,
+    "discarded_noise": [],
+    "subsegment_trimmed_count": 0,
+    "subsegment_trimmed": [],
+    "dropped_lt_500m_post_trim": 0,
+    "dropped_short_outer_count": 0,
+    "interior_island_count": 1272,
+    "interior_island_lengths_m": [
+      25009.3,
+      13152.6,
+      11113.2,
+      6135.7,
+      6103.7
+    ]
+  },
+  "2021": {
+    "otsu_threshold": 0.447265625,
+    "closing_radius_used": 3,
+    "trim_1500m_applied": false,
+    "subpixel_contour_level": "otsu_threshold_on_continuous_fused_conf",
+    "num_water_blobs": 521,
+    "largest_blob_pct": 85.1794924798869,
+    "fragmented_flag": false,
+    "threshold_flag": false,
+    "min_length_threshold_used": 1000.0,
+    "min_post_trim_length_used": null,
+    "combined_noise_rule": "sr<0.3 AND cls7>=cls6 AND (fused-ref)>0.15",
+    "raw_outer_contour_count": 1778,
+    "kept_baseline_length_only_count": 6,
+    "kept_stage1_count": 6,
+    "kept_segment_count": 6,
+    "kept_segment_lengths_m": [
+      61872.1,
+      43641.2,
+      23720.8,
+      18851.9,
+      2539.1,
+      1268.6
+    ],
+    "kept_segment_edges": [
+      "W->W",
+      "N->E",
+      "E->W",
+      "W->W",
+      "W->W",
+      "E->E"
+    ],
+    "kept_segment_straightness": [
+      0.0201,
+      0.1273,
+      0.6418,
+      0.0066,
+      0.5541,
+      0.6912
+    ],
+    "discarded_noise_count": 0,
+    "discarded_noise": [],
+    "subsegment_trimmed_count": 0,
+    "subsegment_trimmed": [],
+    "dropped_lt_500m_post_trim": 0,
+    "dropped_short_outer_count": 45,
+    "interior_island_count": 2019,
+    "interior_island_lengths_m": [
+      26041.3,
+      18034.5,
+      12110.9,
+      6438.1,
+      6382.7
+    ]
+  },
+  "2022": {
+    "otsu_threshold": 0.458984375,
+    "closing_radius_used": 3,
+    "trim_1500m_applied": false,
+    "subpixel_contour_level": "otsu_threshold_on_continuous_fused_conf",
+    "num_water_blobs": 269,
+    "largest_blob_pct": 86.11969059032634,
+    "fragmented_flag": false,
+    "threshold_flag": false,
+    "min_length_threshold_used": 1000.0,
+    "min_post_trim_length_used": null,
+    "combined_noise_rule": "sr<0.3 AND cls7>=cls6 AND (fused-ref)>0.15",
+    "raw_outer_contour_count": 876,
+    "kept_baseline_length_only_count": 4,
+    "kept_stage1_count": 4,
+    "kept_segment_count": 4,
+    "kept_segment_lengths_m": [
+      43306.4,
+      21427.6,
+      19351.2,
+      7607.9
+    ],
+    "kept_segment_edges": [
+      "W->W",
+      "E->W",
+      "N->E",
+      "W->N"
+    ],
+    "kept_segment_straightness": [
+      0.0449,
+      0.7239,
+      0.5642,
+      0.5208
+    ],
+    "discarded_noise_count": 0,
+    "discarded_noise": [],
+    "subsegment_trimmed_count": 0,
+    "subsegment_trimmed": [],
+    "dropped_lt_500m_post_trim": 0,
+    "dropped_short_outer_count": 3,
+    "interior_island_count": 1196,
+    "interior_island_lengths_m": [
+      22893.5,
+      5930.1,
+      4235.0,
+      3392.5,
+      2963.9
+    ]
+  },
+  "2023": {
+    "otsu_threshold": 0.501953125,
+    "closing_radius_used": 3,
+    "trim_1500m_applied": false,
+    "subpixel_contour_level": "otsu_threshold_on_continuous_fused_conf",
+    "num_water_blobs": 275,
+    "largest_blob_pct": 81.91556601007369,
+    "fragmented_flag": false,
+    "threshold_flag": false,
+    "min_length_threshold_used": 1000.0,
+    "min_post_trim_length_used": null,
+    "combined_noise_rule": "sr<0.3 AND cls7>=cls6 AND (fused-ref)>0.15",
+    "raw_outer_contour_count": 1017,
+    "kept_baseline_length_only_count": 2,
+    "kept_stage1_count": 2,
+    "kept_segment_count": 2,
+    "kept_segment_lengths_m": [
+      36033.3,
+      16370.0
+    ],
+    "kept_segment_edges": [
+      "E->N",
+      "N->E"
+    ],
+    "kept_segment_straightness": [
+      0.358,
+      0.6705
+    ],
+    "discarded_noise_count": 0,
+    "discarded_noise": [],
+    "subsegment_trimmed_count": 0,
+    "subsegment_trimmed": [],
+    "dropped_lt_500m_post_trim": 0,
+    "dropped_short_outer_count": 0,
+    "interior_island_count": 1418,
+    "interior_island_lengths_m": [
+      34102.9,
+      8339.9,
+      7590.5,
+      4343.1,
+      3359.6
+    ]
+  },
+  "2024": {
+    "otsu_threshold": 0.498046875,
+    "closing_radius_used": 3,
+    "trim_1500m_applied": false,
+    "subpixel_contour_level": "otsu_threshold_on_continuous_fused_conf",
+    "num_water_blobs": 303,
+    "largest_blob_pct": 82.92681482183472,
+    "fragmented_flag": false,
+    "threshold_flag": false,
+    "min_length_threshold_used": 1000.0,
+    "min_post_trim_length_used": null,
+    "combined_noise_rule": "sr<0.3 AND cls7>=cls6 AND (fused-ref)>0.15",
+    "raw_outer_contour_count": 828,
+    "kept_baseline_length_only_count": 2,
+    "kept_stage1_count": 2,
+    "kept_segment_count": 2,
+    "kept_segment_lengths_m": [
+      43937.8,
+      17245.9
+    ],
+    "kept_segment_edges": [
+      "E->N",
+      "N->E"
+    ],
+    "kept_segment_straightness": [
+      0.3666,
+      0.6327
+    ],
+    "discarded_noise_count": 0,
+    "discarded_noise": [],
+    "subsegment_trimmed_count": 0,
+    "subsegment_trimmed": [],
+    "dropped_lt_500m_post_trim": 0,
+    "dropped_short_outer_count": 3,
+    "interior_island_count": 1108,
+    "interior_island_lengths_m": [
+      32263.0,
+      5314.7,
+      4740.9,
+      3894.3,
+      3478.6
+    ]
+  },
+  "2025": {
+    "otsu_threshold": 0.533203125,
+    "closing_radius_used": 3,
+    "trim_1500m_applied": false,
+    "subpixel_contour_level": "otsu_threshold_on_continuous_fused_conf",
+    "num_water_blobs": 383,
+    "largest_blob_pct": 81.61460270082083,
+    "fragmented_flag": false,
+    "threshold_flag": false,
+    "min_length_threshold_used": 1000.0,
+    "min_post_trim_length_used": null,
+    "combined_noise_rule": "sr<0.3 AND cls7>=cls6 AND (fused-ref)>0.15",
+    "raw_outer_contour_count": 1069,
+    "kept_baseline_length_only_count": 3,
+    "kept_stage1_count": 3,
+    "kept_segment_count": 3,
+    "kept_segment_lengths_m": [
+      59355.5,
+      18700.1,
+      9533.8
+    ],
+    "kept_segment_edges": [
+      "E->W",
+      "N->E",
+      "W->W"
+    ],
+    "kept_segment_straightness": [
+      0.2757,
+      0.5906,
+      0.0108
+    ],
+    "discarded_noise_count": 0,
+    "discarded_noise": [],
+    "subsegment_trimmed_count": 0,
+    "subsegment_trimmed": [],
+    "dropped_lt_500m_post_trim": 0,
+    "dropped_short_outer_count": 5,
+    "interior_island_count": 1526,
+    "interior_island_lengths_m": [
+      32085.3,
+      9145.8,
+      6863.7,
+      5560.4,
+      4630.1
+    ]
+  },
+  "2026": {
+    "otsu_threshold": 0.427734375,
+    "closing_radius_used": 3,
+    "trim_1500m_applied": false,
+    "subpixel_contour_level": "otsu_threshold_on_continuous_fused_conf",
+    "num_water_blobs": 571,
+    "largest_blob_pct": 84.06052742419232,
+    "fragmented_flag": false,
+    "threshold_flag": false,
+    "min_length_threshold_used": 1000.0,
+    "min_post_trim_length_used": null,
+    "combined_noise_rule": "sr<0.3 AND cls7>=cls6 AND (fused-ref)>0.15",
+    "raw_outer_contour_count": 1244,
+    "kept_baseline_length_only_count": 2,
+    "kept_stage1_count": 2,
+    "kept_segment_count": 2,
+    "kept_segment_lengths_m": [
+      54341.6,
+      16467.9
+    ],
+    "kept_segment_edges": [
+      "E->N",
+      "N->E"
+    ],
+    "kept_segment_straightness": [
+      0.2415,
+      0.6938
+    ],
+    "discarded_noise_count": 0,
+    "discarded_noise": [],
+    "subsegment_trimmed_count": 0,
+    "subsegment_trimmed": [],
+    "dropped_lt_500m_post_trim": 0,
+    "dropped_short_outer_count": 7,
+    "interior_island_count": 1756,
+    "interior_island_lengths_m": [
+      28830.0,
+      25996.1,
+      8291.0,
+      5288.4,
+      1942.1
+    ]
+  }
+}
