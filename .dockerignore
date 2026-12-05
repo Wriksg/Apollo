@@ -21,3 +21,7 @@ models/siamese_unet_best.onnx
 *.tif
 *.npz
 *.zip
+!data/cache/backtest
+!data/cache/backtest/**
+!data/cache/handoff
+!data/cache/handoff/**

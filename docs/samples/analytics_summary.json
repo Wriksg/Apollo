@@ -1,0 +1,7 @@
+{
+  "total_segments": 200,
+  "total_exposed_households": 22,
+  "total_critical_facilities": 40,
+  "segments_breaching_within_24h": 10,
+  "average_confidence": 0.8
+}

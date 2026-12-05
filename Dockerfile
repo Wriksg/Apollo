@@ -8,6 +8,9 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY app ./app
 COPY data/segments.json ./data/segments.json
 COPY data/cache/risk_ttb/segment_ttb_risk.geojson ./data/cache/risk_ttb/segment_ttb_risk.geojson
+COPY data/cache/backtest/backtest_validation_report.json ./data/cache/backtest/backtest_validation_report.json
+COPY data/cache/backtest/backtest_segment_metrics.csv ./data/cache/backtest/backtest_segment_metrics.csv
+COPY data/cache/handoff/role2_handoff_manifest.json ./data/cache/handoff/role2_handoff_manifest.json
 COPY models/apollo_risk.onnx ./models/apollo_risk.onnx
 COPY fonts ./fonts
 COPY config.yaml .

@@ -1,0 +1,3205 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.964224,
+          25.027228
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T271_U000",
+        "river": "GANGA_F0_T271",
+        "time_to_breach_hours": 0.0,
+        "risk_level": "critical"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.948578,
+          25.038197
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T251_U000",
+        "river": "GANGA_F0_T251",
+        "time_to_breach_hours": 0.0,
+        "risk_level": "critical"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.950295,
+          25.037318
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T253_U000",
+        "river": "GANGA_F0_T253",
+        "time_to_breach_hours": 0.0,
+        "risk_level": "critical"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.96838,
+          25.023346
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T277_U000",
+        "river": "GANGA_F0_T277",
+        "time_to_breach_hours": 0.0,
+        "risk_level": "critical"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.952747,
+          25.035809
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T256_U000",
+        "river": "GANGA_F0_T256",
+        "time_to_breach_hours": 0.0,
+        "risk_level": "critical"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.96904,
+          25.022697
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T278_U000",
+        "river": "GANGA_F0_T278",
+        "time_to_breach_hours": 0.0,
+        "risk_level": "critical"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.970242,
+          25.021251
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T280_U000",
+        "river": "GANGA_F0_T280",
+        "time_to_breach_hours": 0.0,
+        "risk_level": "critical"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.970766,
+          25.020485
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T281_U000",
+        "river": "GANGA_F0_T281",
+        "time_to_breach_hours": 0.0,
+        "risk_level": "critical"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.971875,
+          25.018988
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T283_U000",
+        "river": "GANGA_F0_T283",
+        "time_to_breach_hours": 0.0,
+        "risk_level": "critical"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.955303,
+          25.034246
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T259_U000",
+        "river": "GANGA_F0_T259",
+        "time_to_breach_hours": 0.0,
+        "risk_level": "critical"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.949415,
+          25.037681
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T252_U000",
+        "river": "GANGA_F0_T252",
+        "time_to_breach_hours": 3088.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.964957,
+          25.026614
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T272_U000",
+        "river": "GANGA_F0_T272",
+        "time_to_breach_hours": 8908.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.963556,
+          25.027923
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T270_U000",
+        "river": "GANGA_F0_T270",
+        "time_to_breach_hours": 2161.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.967739,
+          25.024034
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T276_U000",
+        "river": "GANGA_F0_T276",
+        "time_to_breach_hours": 2773.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.969647,
+          25.021966
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T279_U000",
+        "river": "GANGA_F0_T279",
+        "time_to_breach_hours": 1292.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.951939,
+          25.036317
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T255_U000",
+        "river": "GANGA_F0_T255",
+        "time_to_breach_hours": 9214.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.967049,
+          25.024682
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T275_U000",
+        "river": "GANGA_F0_T275",
+        "time_to_breach_hours": 6477.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.966333,
+          25.025356
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T274_U000",
+        "river": "GANGA_F0_T274",
+        "time_to_breach_hours": 10229.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.971299,
+          25.019713
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T282_U000",
+        "river": "GANGA_F0_T282",
+        "time_to_breach_hours": 3254.3,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.972805,
+          25.017576
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T284_U000",
+        "river": "GANGA_F0_T284",
+        "time_to_breach_hours": 4390.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.953735,
+          25.035482
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T257_U000",
+        "river": "GANGA_F0_T257",
+        "time_to_breach_hours": 1957.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.954496,
+          25.034857
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T258_U000",
+        "river": "GANGA_F0_T258",
+        "time_to_breach_hours": 6570.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.95595,
+          25.033733
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T260_U000",
+        "river": "GANGA_F0_T260",
+        "time_to_breach_hours": 11494.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.95118,
+          25.036845
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T254_U000",
+        "river": "GANGA_F0_T254",
+        "time_to_breach_hours": 14532.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.962825,
+          25.028547
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T269_U000",
+        "river": "GANGA_F0_T269",
+        "time_to_breach_hours": 14834.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.962227,
+          25.029286
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T268_U000",
+        "river": "GANGA_F0_T268",
+        "time_to_breach_hours": 26529.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.961524,
+          25.029894
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T267_U000",
+        "river": "GANGA_F0_T267",
+        "time_to_breach_hours": 36331.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.96075,
+          25.030494
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T266_U000",
+        "river": "GANGA_F0_T266",
+        "time_to_breach_hours": 40387.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.965622,
+          25.025953
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T273_U000",
+        "river": "GANGA_F0_T273",
+        "time_to_breach_hours": 14496.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.94691,
+          25.039046
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T250_U000",
+        "river": "GANGA_F0_T250",
+        "time_to_breach_hours": 15853.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.939114,
+          25.019767
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T328_U000",
+        "river": "GANGA_F1_T328",
+        "time_to_breach_hours": 304885.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.939965,
+          25.019295
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T327_U000",
+        "river": "GANGA_F1_T327",
+        "time_to_breach_hours": 313384.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.938672,
+          25.042344
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T240_U000",
+        "river": "GANGA_F0_T240",
+        "time_to_breach_hours": 398181.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.938306,
+          25.020255
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T329_U000",
+        "river": "GANGA_F1_T329",
+        "time_to_breach_hours": 460359.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.937752,
+          25.042703
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T239_U000",
+        "river": "GANGA_F0_T239",
+        "time_to_breach_hours": 465374.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.936854,
+          25.043073
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T238_U000",
+        "river": "GANGA_F0_T238",
+        "time_to_breach_hours": 500569.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.93681,
+          25.021228
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T330_U000",
+        "river": "GANGA_F1_T330",
+        "time_to_breach_hours": 504268.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.935921,
+          25.043369
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T237_U000",
+        "river": "GANGA_F0_T237",
+        "time_to_breach_hours": 622045.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.934983,
+          25.043658
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T236_U000",
+        "river": "GANGA_F0_T236",
+        "time_to_breach_hours": 717845.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.934131,
+          25.044074
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T235_U000",
+        "river": "GANGA_F0_T235",
+        "time_to_breach_hours": 1014316.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.943173,
+          25.040305
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T245_U000",
+        "river": "GANGA_F0_T245",
+        "time_to_breach_hours": 166569.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.902376,
+          25.05703
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T199_U000",
+        "river": "GANGA_F0_T199",
+        "time_to_breach_hours": 30356.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.9,
+          25.058214
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T198_U000",
+        "river": "GANGA_F0_T198",
+        "time_to_breach_hours": 223228.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.877227,
+          25.065152
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T172_U000",
+        "river": "GANGA_F0_T172",
+        "time_to_breach_hours": 615586.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.958441,
+          25.032154
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T263_U000",
+        "river": "GANGA_F0_T263",
+        "time_to_breach_hours": 47164.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.957649,
+          25.032705
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T262_U000",
+        "river": "GANGA_F0_T262",
+        "time_to_breach_hours": 47418.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.959203,
+          25.031592
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T264_U000",
+        "river": "GANGA_F0_T264",
+        "time_to_breach_hours": 61388.3,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.956872,
+          25.033252
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T261_U000",
+        "river": "GANGA_F0_T261",
+        "time_to_breach_hours": 27356.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.959986,
+          25.031037
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T265_U000",
+        "river": "GANGA_F0_T265",
+        "time_to_breach_hours": 48682.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.875637,
+          25.06593
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T171_U000",
+        "river": "GANGA_F0_T171",
+        "time_to_breach_hours": 401977.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.940216,
+          25.041644
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T241_U000",
+        "river": "GANGA_F0_T241",
+        "time_to_breach_hours": 225374.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.873828,
+          25.066681
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T169_U000",
+        "river": "GANGA_F0_T169",
+        "time_to_breach_hours": 160710.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.872215,
+          25.067469
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T168_U000",
+        "river": "GANGA_F0_T168",
+        "time_to_breach_hours": 193110.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.874692,
+          25.066238
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T170_U000",
+        "river": "GANGA_F0_T170",
+        "time_to_breach_hours": 476368.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.941088,
+          25.018776
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T326_U000",
+        "river": "GANGA_F1_T326",
+        "time_to_breach_hours": 332407.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.942267,
+          25.017972
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T324_U000",
+        "river": "GANGA_F1_T324",
+        "time_to_breach_hours": 398338.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.943383,
+          25.017375
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T323_U000",
+        "river": "GANGA_F1_T323",
+        "time_to_breach_hours": 449628.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.944255,
+          25.016923
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T322_U000",
+        "river": "GANGA_F1_T322",
+        "time_to_breach_hours": 505530.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.929335,
+          25.045671
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T230_U000",
+        "river": "GANGA_F0_T230",
+        "time_to_breach_hours": 788717.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.945076,
+          25.016399
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T321_U000",
+        "river": "GANGA_F1_T321",
+        "time_to_breach_hours": 1002756.3,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.924462,
+          25.014459
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F4_T778_U000",
+        "river": "GANGA_F4_T778",
+        "time_to_breach_hours": 1156454.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.9324,
+          25.044623
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T234_U000",
+        "river": "GANGA_F0_T234",
+        "time_to_breach_hours": 5342626.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.946449,
+          25.015257
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T320_U000",
+        "river": "GANGA_F1_T320",
+        "time_to_breach_hours": 5589182.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.851322,
+          25.081445
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T123_U000",
+        "river": "GANGA_F0_T123",
+        "time_to_breach_hours": 122972.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.849821,
+          25.082314
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T124_U000",
+        "river": "GANGA_F0_T124",
+        "time_to_breach_hours": 134464.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.894396,
+          25.033879
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T416_U000",
+        "river": "GANGA_F1_T416",
+        "time_to_breach_hours": 151965.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.835285,
+          25.078142
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T660_U000",
+        "river": "GANGA_F3_T660",
+        "time_to_breach_hours": 155645.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.89531,
+          25.03415
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T415_U000",
+        "river": "GANGA_F1_T415",
+        "time_to_breach_hours": 156445.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.89338,
+          25.033771
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T417_U000",
+        "river": "GANGA_F1_T417",
+        "time_to_breach_hours": 160931.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.892372,
+          25.033683
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T418_U000",
+        "river": "GANGA_F1_T418",
+        "time_to_breach_hours": 166407.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.891392,
+          25.033609
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T419_U000",
+        "river": "GANGA_F1_T419",
+        "time_to_breach_hours": 170953.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.896237,
+          25.034415
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T414_U000",
+        "river": "GANGA_F1_T414",
+        "time_to_breach_hours": 172789.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.890386,
+          25.033575
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T420_U000",
+        "river": "GANGA_F1_T420",
+        "time_to_breach_hours": 179386.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.848301,
+          25.083156
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T125_U000",
+        "river": "GANGA_F0_T125",
+        "time_to_breach_hours": 180678.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.889406,
+          25.033471
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T421_U000",
+        "river": "GANGA_F1_T421",
+        "time_to_breach_hours": 184636.3,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.887459,
+          25.033533
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T423_U000",
+        "river": "GANGA_F1_T423",
+        "time_to_breach_hours": 186330.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.88843,
+          25.033608
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T422_U000",
+        "river": "GANGA_F1_T422",
+        "time_to_breach_hours": 187776.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.886454,
+          25.033627
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T424_U000",
+        "river": "GANGA_F1_T424",
+        "time_to_breach_hours": 190628.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.897208,
+          25.034644
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T413_U000",
+        "river": "GANGA_F1_T413",
+        "time_to_breach_hours": 192973.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.901511,
+          25.035567
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T373_U000",
+        "river": "GANGA_F1_T373",
+        "time_to_breach_hours": 197750.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.885439,
+          25.03363
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T425_U000",
+        "river": "GANGA_F1_T425",
+        "time_to_breach_hours": 200718.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.88443,
+          25.033657
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T426_U000",
+        "river": "GANGA_F1_T426",
+        "time_to_breach_hours": 202899.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.903348,
+          25.035384
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T372_U000",
+        "river": "GANGA_F1_T372",
+        "time_to_breach_hours": 203873.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.883485,
+          25.033809
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T427_U000",
+        "river": "GANGA_F1_T427",
+        "time_to_breach_hours": 205764.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.882474,
+          25.03382
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T428_U000",
+        "river": "GANGA_F1_T428",
+        "time_to_breach_hours": 213311.3,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.904321,
+          25.035193
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T371_U000",
+        "river": "GANGA_F1_T371",
+        "time_to_breach_hours": 215742.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.899068,
+          25.035
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T412_U000",
+        "river": "GANGA_F1_T412",
+        "time_to_breach_hours": 215920.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.881466,
+          25.033872
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T429_U000",
+        "river": "GANGA_F1_T429",
+        "time_to_breach_hours": 218161.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.905282,
+          25.035007
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T370_U000",
+        "river": "GANGA_F1_T370",
+        "time_to_breach_hours": 218943.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.880518,
+          25.034033
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T430_U000",
+        "river": "GANGA_F1_T430",
+        "time_to_breach_hours": 223906.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.879506,
+          25.034105
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T431_U000",
+        "river": "GANGA_F1_T431",
+        "time_to_breach_hours": 230388.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.916988,
+          25.024862
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F4_T795_U000",
+        "river": "GANGA_F4_T795",
+        "time_to_breach_hours": 234469.3,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.869963,
+          25.035012
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T440_U000",
+        "river": "GANGA_F1_T440",
+        "time_to_breach_hours": 235305.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.878545,
+          25.034264
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T432_U000",
+        "river": "GANGA_F1_T432",
+        "time_to_breach_hours": 239947.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.87755,
+          25.034234
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T433_U000",
+        "river": "GANGA_F1_T433",
+        "time_to_breach_hours": 245220.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.876546,
+          25.034217
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T434_U000",
+        "river": "GANGA_F1_T434",
+        "time_to_breach_hours": 246559.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.875461,
+          25.034207
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T435_U000",
+        "river": "GANGA_F1_T435",
+        "time_to_breach_hours": 254203.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.871683,
+          25.034606
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T439_U000",
+        "river": "GANGA_F1_T439",
+        "time_to_breach_hours": 256894.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.835665,
+          25.085831
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T080_U000",
+        "river": "GANGA_F0_T080",
+        "time_to_breach_hours": 259686.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.874661,
+          25.034087
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T436_U000",
+        "river": "GANGA_F1_T436",
+        "time_to_breach_hours": 270906.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.90723,
+          25.034792
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T369_U000",
+        "river": "GANGA_F1_T369",
+        "time_to_breach_hours": 273452.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.873566,
+          25.034097
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T437_U000",
+        "river": "GANGA_F1_T437",
+        "time_to_breach_hours": 284816.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.872566,
+          25.034272
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T438_U000",
+        "river": "GANGA_F1_T438",
+        "time_to_breach_hours": 307514.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.957573,
+          24.992714
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F6_T886_U000",
+        "river": "GANGA_F6_T886",
+        "time_to_breach_hours": 335108.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.957957,
+          24.99503
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F6_T885_U000",
+        "river": "GANGA_F6_T885",
+        "time_to_breach_hours": 400939.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.868742,
+          25.028837
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T446_U000",
+        "river": "GANGA_F1_T446",
+        "time_to_breach_hours": 493778.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.869805,
+          25.030308
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T445_U000",
+        "river": "GANGA_F1_T445",
+        "time_to_breach_hours": 522624.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.869798,
+          25.033
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T443_U000",
+        "river": "GANGA_F1_T443",
+        "time_to_breach_hours": 530228.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.870013,
+          25.031297
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T444_U000",
+        "river": "GANGA_F1_T444",
+        "time_to_breach_hours": 545982.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.832344,
+          25.086096
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F5_T852_U000",
+        "river": "GANGA_F5_T852",
+        "time_to_breach_hours": 552032.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.960964,
+          24.993869
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T290_U000",
+        "river": "GANGA_F1_T290",
+        "time_to_breach_hours": 561158.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.859491,
+          25.010528
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T557_U000",
+        "river": "GANGA_F2_T557",
+        "time_to_breach_hours": 590348.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.860327,
+          25.010045
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T556_U000",
+        "river": "GANGA_F2_T556",
+        "time_to_breach_hours": 606771.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.858784,
+          25.011213
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T558_U000",
+        "river": "GANGA_F2_T558",
+        "time_to_breach_hours": 613865.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.86117,
+          25.009558
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T555_U000",
+        "river": "GANGA_F2_T555",
+        "time_to_breach_hours": 621221.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.863024,
+          25.008882
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T553_U000",
+        "river": "GANGA_F2_T553",
+        "time_to_breach_hours": 633376.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.961719,
+          24.992293
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T289_U000",
+        "river": "GANGA_F1_T289",
+        "time_to_breach_hours": 634807.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.848217,
+          25.09795
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T690_U000",
+        "river": "GANGA_F3_T690",
+        "time_to_breach_hours": 640531.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.86217,
+          25.009274
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T554_U000",
+        "river": "GANGA_F2_T554",
+        "time_to_breach_hours": 641998.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.857081,
+          25.077539
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T115_U000",
+        "river": "GANGA_F0_T115",
+        "time_to_breach_hours": 650260.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.851377,
+          25.100127
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T694_U000",
+        "river": "GANGA_F3_T694",
+        "time_to_breach_hours": 661362.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.849818,
+          25.099023
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T692_U000",
+        "river": "GANGA_F3_T692",
+        "time_to_breach_hours": 665195.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.863946,
+          25.008574
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T552_U000",
+        "river": "GANGA_F2_T552",
+        "time_to_breach_hours": 671517.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.859227,
+          25.103664
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T702_U000",
+        "river": "GANGA_F3_T702",
+        "time_to_breach_hours": 671567.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.852165,
+          25.100578
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T695_U000",
+        "river": "GANGA_F3_T695",
+        "time_to_breach_hours": 671955.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.850598,
+          25.099572
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T693_U000",
+        "river": "GANGA_F3_T693",
+        "time_to_breach_hours": 674082.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.858212,
+          25.011863
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T559_U000",
+        "river": "GANGA_F2_T559",
+        "time_to_breach_hours": 680076.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.852932,
+          25.101161
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T696_U000",
+        "river": "GANGA_F3_T696",
+        "time_to_breach_hours": 684226.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.849013,
+          25.098504
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T691_U000",
+        "river": "GANGA_F3_T691",
+        "time_to_breach_hours": 709090.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.855703,
+          25.102262
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T699_U000",
+        "river": "GANGA_F3_T699",
+        "time_to_breach_hours": 723906.3,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.856653,
+          25.102606
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T700_U000",
+        "river": "GANGA_F3_T700",
+        "time_to_breach_hours": 724472.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.85392,
+          25.101577
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T697_U000",
+        "river": "GANGA_F3_T697",
+        "time_to_breach_hours": 727516.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.857572,
+          25.102923
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T701_U000",
+        "river": "GANGA_F3_T701",
+        "time_to_breach_hours": 730685.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.846663,
+          25.097028
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T689_U000",
+        "river": "GANGA_F3_T689",
+        "time_to_breach_hours": 735967.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.864884,
+          25.008268
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T551_U000",
+        "river": "GANGA_F2_T551",
+        "time_to_breach_hours": 752276.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.854835,
+          25.101927
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T698_U000",
+        "river": "GANGA_F3_T698",
+        "time_to_breach_hours": 766206.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.857537,
+          25.012868
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T560_U000",
+        "river": "GANGA_F2_T560",
+        "time_to_breach_hours": 766395.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.866781,
+          25.026551
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T451_U000",
+        "river": "GANGA_F1_T451",
+        "time_to_breach_hours": 776809.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.866503,
+          25.008093
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T550_U000",
+        "river": "GANGA_F2_T550",
+        "time_to_breach_hours": 874678.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.868451,
+          25.007906
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T547_U000",
+        "river": "GANGA_F2_T547",
+        "time_to_breach_hours": 877286.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.85566,
+          25.043246
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T604_U000",
+        "river": "GANGA_F2_T604",
+        "time_to_breach_hours": 926298.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.85726,
+          25.042179
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T602_U000",
+        "river": "GANGA_F2_T602",
+        "time_to_breach_hours": 955003.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.85627,
+          25.016464
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T565_U000",
+        "river": "GANGA_F2_T565",
+        "time_to_breach_hours": 971655.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.867988,
+          25.105913
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T712_U000",
+        "river": "GANGA_F3_T712",
+        "time_to_breach_hours": 981672.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.856711,
+          25.01448
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T562_U000",
+        "river": "GANGA_F2_T562",
+        "time_to_breach_hours": 990230.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.863164,
+          25.09847
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T048_U000",
+        "river": "GANGA_F0_T048",
+        "time_to_breach_hours": 1021320.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.85803,
+          25.041674
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T601_U000",
+        "river": "GANGA_F2_T601",
+        "time_to_breach_hours": 1027893.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.856445,
+          25.0427
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T603_U000",
+        "river": "GANGA_F2_T603",
+        "time_to_breach_hours": 1045120.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.859581,
+          25.040744
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T600_U000",
+        "river": "GANGA_F2_T600",
+        "time_to_breach_hours": 1093988.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.867037,
+          25.105619
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T711_U000",
+        "river": "GANGA_F3_T711",
+        "time_to_breach_hours": 1151404.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.856286,
+          25.017903
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T566_U000",
+        "river": "GANGA_F2_T566",
+        "time_to_breach_hours": 1169297.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.854049,
+          25.043982
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T605_U000",
+        "river": "GANGA_F2_T605",
+        "time_to_breach_hours": 1171675.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.861206,
+          25.098299
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T049_U000",
+        "river": "GANGA_F0_T049",
+        "time_to_breach_hours": 1176934.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.865492,
+          25.025331
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T452_U000",
+        "river": "GANGA_F1_T452",
+        "time_to_breach_hours": 1207867.3,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.864138,
+          25.098629
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T047_U000",
+        "river": "GANGA_F0_T047",
+        "time_to_breach_hours": 1216121.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.863154,
+          25.023653
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T455_U000",
+        "river": "GANGA_F1_T455",
+        "time_to_breach_hours": 1244312.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.831362,
+          25.086929
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F5_T872_U000",
+        "river": "GANGA_F5_T872",
+        "time_to_breach_hours": 1249541.3,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.86889,
+          25.106256
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T713_U000",
+        "river": "GANGA_F3_T713",
+        "time_to_breach_hours": 1253208.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.880932,
+          25.010532
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T492_U000",
+        "river": "GANGA_F1_T492",
+        "time_to_breach_hours": 1296334.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.865186,
+          25.105123
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T710_U000",
+        "river": "GANGA_F3_T710",
+        "time_to_breach_hours": 1320944.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.869818,
+          25.008474
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T546_U000",
+        "river": "GANGA_F2_T546",
+        "time_to_breach_hours": 1329060.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.851679,
+          25.045998
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T609_U000",
+        "river": "GANGA_F2_T609",
+        "time_to_breach_hours": 1390772.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.883182,
+          25.009006
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T495_U000",
+        "river": "GANGA_F1_T495",
+        "time_to_breach_hours": 1397550.3,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.912157,
+          25.033873
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T362_U000",
+        "river": "GANGA_F1_T362",
+        "time_to_breach_hours": 1397814.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.871632,
+          25.107257
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T716_U000",
+        "river": "GANGA_F3_T716",
+        "time_to_breach_hours": 1408003.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.88216,
+          25.009679
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T494_U000",
+        "river": "GANGA_F1_T494",
+        "time_to_breach_hours": 1436512.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.879848,
+          25.010899
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T491_U000",
+        "river": "GANGA_F1_T491",
+        "time_to_breach_hours": 1458811.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.884508,
+          25.007686
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T497_U000",
+        "river": "GANGA_F1_T497",
+        "time_to_breach_hours": 1492197.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.864723,
+          25.024757
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T453_U000",
+        "river": "GANGA_F1_T453",
+        "time_to_breach_hours": 1492516.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.885105,
+          25.006955
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T498_U000",
+        "river": "GANGA_F1_T498",
+        "time_to_breach_hours": 1505707.3,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.869803,
+          25.106598
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T714_U000",
+        "river": "GANGA_F3_T714",
+        "time_to_breach_hours": 1530800.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.862386,
+          25.023105
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T456_U000",
+        "river": "GANGA_F1_T456",
+        "time_to_breach_hours": 1538086.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.88387,
+          25.008377
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T496_U000",
+        "river": "GANGA_F1_T496",
+        "time_to_breach_hours": 1572466.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.886284,
+          25.005254
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T500_U000",
+        "river": "GANGA_F1_T500",
+        "time_to_breach_hours": 1736918.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.887654,
+          24.998388
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T508_U000",
+        "river": "GANGA_F1_T508",
+        "time_to_breach_hours": 1737314.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.856446,
+          25.018891
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T567_U000",
+        "river": "GANGA_F2_T567",
+        "time_to_breach_hours": 1791493.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.885696,
+          25.006224
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T499_U000",
+        "river": "GANGA_F1_T499",
+        "time_to_breach_hours": 1803505.3,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.861568,
+          25.022602
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T457_U000",
+        "river": "GANGA_F1_T457",
+        "time_to_breach_hours": 1856998.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.914981,
+          25.033277
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T361_U000",
+        "river": "GANGA_F1_T361",
+        "time_to_breach_hours": 1884242.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.863954,
+          25.024195
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T454_U000",
+        "river": "GANGA_F1_T454",
+        "time_to_breach_hours": 1904999.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.88764,
+          24.999301
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T507_U000",
+        "river": "GANGA_F1_T507",
+        "time_to_breach_hours": 1915385.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.887641,
+          25.001136
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T505_U000",
+        "river": "GANGA_F1_T505",
+        "time_to_breach_hours": 1972490.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.878815,
+          25.011092
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T490_U000",
+        "river": "GANGA_F1_T490",
+        "time_to_breach_hours": 2021277.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.870713,
+          25.008829
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T545_U000",
+        "river": "GANGA_F2_T545",
+        "time_to_breach_hours": 2049006.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.88779,
+          24.997509
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T509_U000",
+        "river": "GANGA_F1_T509",
+        "time_to_breach_hours": 2277535.2,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.887628,
+          25.000207
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T506_U000",
+        "river": "GANGA_F1_T506",
+        "time_to_breach_hours": 2355286.3,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.870738,
+          25.106899
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T715_U000",
+        "river": "GANGA_F3_T715",
+        "time_to_breach_hours": 2398382.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.887274,
+          25.002914
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T503_U000",
+        "river": "GANGA_F1_T503",
+        "time_to_breach_hours": 2436114.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.856828,
+          25.019571
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T568_U000",
+        "river": "GANGA_F2_T568",
+        "time_to_breach_hours": 2487091.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.865947,
+          25.099072
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F0_T046_U000",
+        "river": "GANGA_F0_T046",
+        "time_to_breach_hours": 2650984.5,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.886855,
+          25.003999
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T502_U000",
+        "river": "GANGA_F1_T502",
+        "time_to_breach_hours": 2752096.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.85748,
+          25.021175
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T569_U000",
+        "river": "GANGA_F2_T569",
+        "time_to_breach_hours": 2930535.4,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.877785,
+          25.011197
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T489_U000",
+        "river": "GANGA_F1_T489",
+        "time_to_breach_hours": 3078441.8,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.887832,
+          24.996578
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T510_U000",
+        "river": "GANGA_F1_T510",
+        "time_to_breach_hours": 3151681.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.887481,
+          25.002004
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T504_U000",
+        "river": "GANGA_F1_T504",
+        "time_to_breach_hours": 3331484.1,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.873354,
+          25.107979
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F3_T717_U000",
+        "river": "GANGA_F3_T717",
+        "time_to_breach_hours": 3804328.7,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.860249,
+          25.021436
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T458_U000",
+        "river": "GANGA_F1_T458",
+        "time_to_breach_hours": 4304989.9,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.872528,
+          25.009371
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F2_T544_U000",
+        "river": "GANGA_F2_T544",
+        "time_to_breach_hours": 6138290.6,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.888341,
+          24.994973
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T511_U000",
+        "river": "GANGA_F1_T511",
+        "time_to_breach_hours": 7049716.0,
+        "risk_level": "moderate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.876026,
+          25.011584
+        ]
+      },
+      "properties": {
+        "segment_id": "GANGA_F1_T488_U000",
+        "river": "GANGA_F1_T488",
+        "time_to_breach_hours": 13082611.5,
+        "risk_level": "moderate"
+      }
+    }
+  ]
+}
